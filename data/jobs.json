@@ -400,11 +400,11 @@
     "last_seen": "2026-11-28"
   },
   {
-    "id": "203152b05ead11b5",
+    "id": "309a6aeeb62c454a",
     "company": "Flexport",
     "title": "Rotational Development Program",
     "category": "Forward Deployed Engineering",
-    "location": "Los Angeles, California, United States; New York City, New York, United States",
+    "location": "Chicago, Illinois, United States; Los Angeles, California, United States",
     "remote": false,
     "early_career": false,
     "experience": {
@@ -417,7 +417,7 @@
     "signals": [
       "Forward Deployed Engineering"
     ],
-    "url": "https://job-boards.greenhouse.io/flexport/jobs/8224715",
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8172300",
     "source": "greenhouse",
     "first_seen": "2026-09-28",
     "last_seen": "2026-11-28"
@@ -446,11 +446,11 @@
     "last_seen": "2026-11-28"
   },
   {
-    "id": "309a6aeeb62c454a",
+    "id": "203152b05ead11b5",
     "company": "Flexport",
     "title": "Rotational Development Program",
     "category": "Forward Deployed Engineering",
-    "location": "Chicago, Illinois, United States; Los Angeles, California, United States",
+    "location": "Los Angeles, California, United States; New York City, New York, United States",
     "remote": false,
     "early_career": false,
     "experience": {
@@ -463,7 +463,7 @@
     "signals": [
       "Forward Deployed Engineering"
     ],
-    "url": "https://job-boards.greenhouse.io/flexport/jobs/8172300",
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8224715",
     "source": "greenhouse",
     "first_seen": "2026-09-28",
     "last_seen": "2026-11-28"
@@ -609,29 +609,6 @@
     "last_seen": "2026-11-28"
   },
   {
-    "id": "eddda721146f3b83",
-    "company": "Contentful",
-    "title": "Solution Engineer",
-    "category": "Implementation Engineering",
-    "location": "Atlanta, Georgia, United States",
-    "remote": false,
-    "early_career": false,
-    "experience": {
-      "min_years": 3,
-      "max_years": null,
-      "is_plus": true,
-      "is_required": false
-    },
-    "score": 10,
-    "signals": [
-      "Implementation Engineering"
-    ],
-    "url": "https://job-boards.greenhouse.io/contentful/jobs/8383638",
-    "source": "greenhouse",
-    "first_seen": "2026-11-12",
-    "last_seen": "2026-11-28"
-  },
-  {
     "id": "e5e180676a710944",
     "company": "Contentful",
     "title": "Solution Engineer",
@@ -678,11 +655,11 @@
     "last_seen": "2026-11-28"
   },
   {
-    "id": "6529a46988a84b8b",
+    "id": "87e8d936dd0db47f",
     "company": "Contentful",
     "title": "Solution Engineer",
     "category": "Implementation Engineering",
-    "location": "San Francisco, California, United States",
+    "location": "Dallas, Texas, United States",
     "remote": false,
     "early_career": false,
     "experience": {
@@ -695,7 +672,7 @@
     "signals": [
       "Implementation Engineering"
     ],
-    "url": "https://job-boards.greenhouse.io/contentful/jobs/8259745",
+    "url": "https://job-boards.greenhouse.io/contentful/jobs/8383644",
     "source": "greenhouse",
     "first_seen": "2026-11-12",
     "last_seen": "2026-11-28"
@@ -724,11 +701,11 @@
     "last_seen": "2026-11-28"
   },
   {
-    "id": "87e8d936dd0db47f",
+    "id": "6529a46988a84b8b",
     "company": "Contentful",
     "title": "Solution Engineer",
     "category": "Implementation Engineering",
-    "location": "Dallas, Texas, United States",
+    "location": "San Francisco, California, United States",
     "remote": false,
     "early_career": false,
     "experience": {
@@ -741,7 +718,30 @@
     "signals": [
       "Implementation Engineering"
     ],
-    "url": "https://job-boards.greenhouse.io/contentful/jobs/8383644",
+    "url": "https://job-boards.greenhouse.io/contentful/jobs/8259745",
+    "source": "greenhouse",
+    "first_seen": "2026-11-12",
+    "last_seen": "2026-11-28"
+  },
+  {
+    "id": "eddda721146f3b83",
+    "company": "Contentful",
+    "title": "Solution Engineer",
+    "category": "Implementation Engineering",
+    "location": "Atlanta, Georgia, United States",
+    "remote": false,
+    "early_career": false,
+    "experience": {
+      "min_years": 3,
+      "max_years": null,
+      "is_plus": true,
+      "is_required": false
+    },
+    "score": 10,
+    "signals": [
+      "Implementation Engineering"
+    ],
+    "url": "https://job-boards.greenhouse.io/contentful/jobs/8383638",
     "source": "greenhouse",
     "first_seen": "2026-11-12",
     "last_seen": "2026-11-28"
@@ -1516,30 +1516,6 @@
     "last_seen": "2026-11-28"
   },
   {
-    "id": "0677cbc05bafc2e6",
-    "company": "Flexport",
-    "title": "Solutions Consultant",
-    "category": "Solutions Engineering",
-    "location": "San Francisco, California, United States",
-    "remote": false,
-    "early_career": false,
-    "experience": {
-      "min_years": 3,
-      "max_years": null,
-      "is_plus": true,
-      "is_required": false
-    },
-    "score": 10,
-    "signals": [
-      "Solutions Engineering",
-      "Sales Engineering"
-    ],
-    "url": "https://job-boards.greenhouse.io/flexport/jobs/8241588",
-    "source": "greenhouse",
-    "first_seen": "2026-09-30",
-    "last_seen": "2026-11-28"
-  },
-  {
     "id": "a138f63207d17304",
     "company": "Flexport",
     "title": "Solutions Consultant",
@@ -1559,6 +1535,30 @@
       "Sales Engineering"
     ],
     "url": "https://job-boards.greenhouse.io/flexport/jobs/8241586",
+    "source": "greenhouse",
+    "first_seen": "2026-09-30",
+    "last_seen": "2026-11-28"
+  },
+  {
+    "id": "0677cbc05bafc2e6",
+    "company": "Flexport",
+    "title": "Solutions Consultant",
+    "category": "Solutions Engineering",
+    "location": "San Francisco, California, United States",
+    "remote": false,
+    "early_career": false,
+    "experience": {
+      "min_years": 3,
+      "max_years": null,
+      "is_plus": true,
+      "is_required": false
+    },
+    "score": 10,
+    "signals": [
+      "Solutions Engineering",
+      "Sales Engineering"
+    ],
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8241588",
     "source": "greenhouse",
     "first_seen": "2026-09-30",
     "last_seen": "2026-11-28"
