@@ -517,29 +517,6 @@
     "last_seen": "2026-12-08"
   },
   {
-    "id": "6d0742325a97545d",
-    "company": "Contentful",
-    "title": "Solution Engineer",
-    "category": "Implementation Engineering",
-    "location": "New York, New York, United States",
-    "remote": false,
-    "early_career": false,
-    "experience": {
-      "min_years": 3,
-      "max_years": null,
-      "is_plus": true,
-      "is_required": false
-    },
-    "score": 10,
-    "signals": [
-      "Implementation Engineering"
-    ],
-    "url": "https://job-boards.greenhouse.io/contentful/jobs/8383603",
-    "source": "greenhouse",
-    "first_seen": "2026-11-12",
-    "last_seen": "2026-12-08"
-  },
-  {
     "id": "eddda721146f3b83",
     "company": "Contentful",
     "title": "Solution Engineer",
@@ -558,29 +535,6 @@
       "Implementation Engineering"
     ],
     "url": "https://job-boards.greenhouse.io/contentful/jobs/8383638",
-    "source": "greenhouse",
-    "first_seen": "2026-11-12",
-    "last_seen": "2026-12-08"
-  },
-  {
-    "id": "87e8d936dd0db47f",
-    "company": "Contentful",
-    "title": "Solution Engineer",
-    "category": "Implementation Engineering",
-    "location": "Dallas, Texas, United States",
-    "remote": false,
-    "early_career": false,
-    "experience": {
-      "min_years": 3,
-      "max_years": null,
-      "is_plus": true,
-      "is_required": false
-    },
-    "score": 10,
-    "signals": [
-      "Implementation Engineering"
-    ],
-    "url": "https://job-boards.greenhouse.io/contentful/jobs/8383644",
     "source": "greenhouse",
     "first_seen": "2026-11-12",
     "last_seen": "2026-12-08"
@@ -650,6 +604,52 @@
       "Implementation Engineering"
     ],
     "url": "https://job-boards.greenhouse.io/contentful/jobs/8383636",
+    "source": "greenhouse",
+    "first_seen": "2026-11-12",
+    "last_seen": "2026-12-08"
+  },
+  {
+    "id": "6d0742325a97545d",
+    "company": "Contentful",
+    "title": "Solution Engineer",
+    "category": "Implementation Engineering",
+    "location": "New York, New York, United States",
+    "remote": false,
+    "early_career": false,
+    "experience": {
+      "min_years": 3,
+      "max_years": null,
+      "is_plus": true,
+      "is_required": false
+    },
+    "score": 10,
+    "signals": [
+      "Implementation Engineering"
+    ],
+    "url": "https://job-boards.greenhouse.io/contentful/jobs/8383603",
+    "source": "greenhouse",
+    "first_seen": "2026-11-12",
+    "last_seen": "2026-12-08"
+  },
+  {
+    "id": "87e8d936dd0db47f",
+    "company": "Contentful",
+    "title": "Solution Engineer",
+    "category": "Implementation Engineering",
+    "location": "Dallas, Texas, United States",
+    "remote": false,
+    "early_career": false,
+    "experience": {
+      "min_years": 3,
+      "max_years": null,
+      "is_plus": true,
+      "is_required": false
+    },
+    "score": 10,
+    "signals": [
+      "Implementation Engineering"
+    ],
+    "url": "https://job-boards.greenhouse.io/contentful/jobs/8383644",
     "source": "greenhouse",
     "first_seen": "2026-11-12",
     "last_seen": "2026-12-08"
@@ -887,30 +887,6 @@
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8877426002",
     "source": "greenhouse",
     "first_seen": "2026-10-17",
-    "last_seen": "2026-12-08"
-  },
-  {
-    "id": "a2411d1da856db50",
-    "company": "GitLab",
-    "title": "Solutions Architect - SLED (West)",
-    "category": "Sales Engineering",
-    "location": "Remote, United States",
-    "remote": true,
-    "early_career": false,
-    "experience": {
-      "min_years": null,
-      "max_years": null,
-      "is_plus": false,
-      "is_required": false
-    },
-    "score": 12,
-    "signals": [
-      "Sales Engineering",
-      "Technical Consulting"
-    ],
-    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8907130002",
-    "source": "greenhouse",
-    "first_seen": "2026-10-23",
     "last_seen": "2026-12-08"
   },
   {
@@ -1438,29 +1414,6 @@
     "url": "https://jobs.ashbyhq.com/ramp/178290e1-ee61-43e1-8781-b82d00f77218",
     "source": "ashby",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-08"
-  },
-  {
-    "id": "40e2f02b1e29770c",
-    "company": "Block",
-    "title": "Business Systems Analyst, IT Vendor Operations",
-    "category": "Technical Support Engineering",
-    "location": "Bay Area, CA, United States of America",
-    "remote": true,
-    "early_career": false,
-    "experience": {
-      "min_years": null,
-      "max_years": null,
-      "is_plus": false,
-      "is_required": false
-    },
-    "score": 12,
-    "signals": [
-      "Technical Support Engineering"
-    ],
-    "url": "http://block.xyz/careers/jobs/5427849008?gh_jid=5427849008",
-    "source": "greenhouse",
-    "first_seen": "2026-11-05",
     "last_seen": "2026-12-08"
   },
   {
