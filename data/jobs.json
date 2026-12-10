@@ -401,29 +401,6 @@
     "last_seen": "2026-12-10"
   },
   {
-    "id": "309a6aeeb62c454a",
-    "company": "Flexport",
-    "title": "Rotational Development Program",
-    "category": "Forward Deployed Engineering",
-    "location": "Chicago, Illinois, United States; Los Angeles, California, United States",
-    "remote": false,
-    "early_career": false,
-    "experience": {
-      "min_years": null,
-      "max_years": null,
-      "is_plus": false,
-      "is_required": false
-    },
-    "score": 10,
-    "signals": [
-      "Forward Deployed Engineering"
-    ],
-    "url": "https://job-boards.greenhouse.io/flexport/jobs/8172300",
-    "source": "greenhouse",
-    "first_seen": "2026-09-28",
-    "last_seen": "2026-12-10"
-  },
-  {
     "id": "7e0b9c6c9e8cd208",
     "company": "Flexport",
     "title": "Rotational Development Program",
@@ -444,6 +421,29 @@
     "url": "https://job-boards.greenhouse.io/flexport/jobs/8353044",
     "source": "greenhouse",
     "first_seen": "2026-11-04",
+    "last_seen": "2026-12-10"
+  },
+  {
+    "id": "309a6aeeb62c454a",
+    "company": "Flexport",
+    "title": "Rotational Development Program",
+    "category": "Forward Deployed Engineering",
+    "location": "Chicago, Illinois, United States; Los Angeles, California, United States",
+    "remote": false,
+    "early_career": false,
+    "experience": {
+      "min_years": null,
+      "max_years": null,
+      "is_plus": false,
+      "is_required": false
+    },
+    "score": 10,
+    "signals": [
+      "Forward Deployed Engineering"
+    ],
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8172300",
+    "source": "greenhouse",
+    "first_seen": "2026-09-28",
     "last_seen": "2026-12-10"
   },
   {
@@ -493,51 +493,26 @@
     "last_seen": "2026-12-10"
   },
   {
-    "id": "21aa20cf15bd0786",
-    "company": "Carta",
-    "title": "Tax Associate",
+    "id": "6529a46988a84b8b",
+    "company": "Contentful",
+    "title": "Solution Engineer",
     "category": "Implementation Engineering",
-    "location": "New York, NY; Santa Clara, CA; Seattle, WA",
+    "location": "San Francisco, California, United States",
     "remote": false,
-    "early_career": true,
+    "early_career": false,
     "experience": {
-      "min_years": null,
+      "min_years": 3,
       "max_years": null,
-      "is_plus": false,
+      "is_plus": true,
       "is_required": false
     },
-    "score": 14,
+    "score": 10,
     "signals": [
-      "Implementation Engineering",
-      "associate"
+      "Implementation Engineering"
     ],
-    "url": "https://job-boards.greenhouse.io/carta/jobs/8208432003",
+    "url": "https://job-boards.greenhouse.io/contentful/jobs/8259745",
     "source": "greenhouse",
-    "first_seen": "2026-11-18",
-    "last_seen": "2026-12-10"
-  },
-  {
-    "id": "fa25a8fc6b28a32a",
-    "company": "Carta",
-    "title": "Tax Associate",
-    "category": "Implementation Engineering",
-    "location": "Sandy, UT",
-    "remote": false,
-    "early_career": true,
-    "experience": {
-      "min_years": null,
-      "max_years": null,
-      "is_plus": false,
-      "is_required": false
-    },
-    "score": 14,
-    "signals": [
-      "Implementation Engineering",
-      "associate"
-    ],
-    "url": "https://job-boards.greenhouse.io/carta/jobs/6652048003",
-    "source": "greenhouse",
-    "first_seen": "2026-11-18",
+    "first_seen": "2026-11-12",
     "last_seen": "2026-12-10"
   },
   {
@@ -564,11 +539,11 @@
     "last_seen": "2026-12-10"
   },
   {
-    "id": "6529a46988a84b8b",
+    "id": "6d0742325a97545d",
     "company": "Contentful",
     "title": "Solution Engineer",
     "category": "Implementation Engineering",
-    "location": "San Francisco, California, United States",
+    "location": "New York, New York, United States",
     "remote": false,
     "early_career": false,
     "experience": {
@@ -581,7 +556,7 @@
     "signals": [
       "Implementation Engineering"
     ],
-    "url": "https://job-boards.greenhouse.io/contentful/jobs/8259745",
+    "url": "https://job-boards.greenhouse.io/contentful/jobs/8383603",
     "source": "greenhouse",
     "first_seen": "2026-11-12",
     "last_seen": "2026-12-10"
@@ -651,29 +626,6 @@
       "Implementation Engineering"
     ],
     "url": "https://job-boards.greenhouse.io/contentful/jobs/8383636",
-    "source": "greenhouse",
-    "first_seen": "2026-11-12",
-    "last_seen": "2026-12-10"
-  },
-  {
-    "id": "6d0742325a97545d",
-    "company": "Contentful",
-    "title": "Solution Engineer",
-    "category": "Implementation Engineering",
-    "location": "New York, New York, United States",
-    "remote": false,
-    "early_career": false,
-    "experience": {
-      "min_years": 3,
-      "max_years": null,
-      "is_plus": true,
-      "is_required": false
-    },
-    "score": 10,
-    "signals": [
-      "Implementation Engineering"
-    ],
-    "url": "https://job-boards.greenhouse.io/contentful/jobs/8383603",
     "source": "greenhouse",
     "first_seen": "2026-11-12",
     "last_seen": "2026-12-10"
@@ -1108,11 +1060,11 @@
     "last_seen": "2026-12-10"
   },
   {
-    "id": "9c6e65556938fe52",
+    "id": "e3d411c110ab8257",
     "company": "Brex",
     "title": "GRC Engineer II",
     "category": "Solutions Engineering",
-    "location": "San Francisco, California, United States",
+    "location": "New York, New York, United States",
     "remote": true,
     "early_career": false,
     "experience": {
@@ -1125,7 +1077,7 @@
     "signals": [
       "Solutions Engineering"
     ],
-    "url": "https://www.brex.com/careers/8980162002?gh_jid=8980162002",
+    "url": "https://www.brex.com/careers/8978901002?gh_jid=8978901002",
     "source": "greenhouse",
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-10"
@@ -1154,11 +1106,11 @@
     "last_seen": "2026-12-10"
   },
   {
-    "id": "e3d411c110ab8257",
+    "id": "9c6e65556938fe52",
     "company": "Brex",
     "title": "GRC Engineer II",
     "category": "Solutions Engineering",
-    "location": "New York, New York, United States",
+    "location": "San Francisco, California, United States",
     "remote": true,
     "early_career": false,
     "experience": {
@@ -1171,7 +1123,7 @@
     "signals": [
       "Solutions Engineering"
     ],
-    "url": "https://www.brex.com/careers/8978901002?gh_jid=8978901002",
+    "url": "https://www.brex.com/careers/8980162002?gh_jid=8980162002",
     "source": "greenhouse",
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-10"
@@ -1552,30 +1504,6 @@
     "url": "https://job-boards.greenhouse.io/intercom/jobs/7122157",
     "source": "greenhouse",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-10"
-  },
-  {
-    "id": "6b33494c39403b78",
-    "company": "Snowflake",
-    "title": "Cloud Support Engineer",
-    "category": "Technical Support Engineering",
-    "location": "US-CA-Dublin",
-    "remote": false,
-    "early_career": true,
-    "experience": {
-      "min_years": null,
-      "max_years": null,
-      "is_plus": false,
-      "is_required": false
-    },
-    "score": 15,
-    "signals": [
-      "Technical Support Engineering",
-      "early career"
-    ],
-    "url": "https://jobs.ashbyhq.com/snowflake/1ebb1380-17b4-472b-86c1-2bbfa6f53b8a",
-    "source": "ashby",
-    "first_seen": "2026-11-05",
     "last_seen": "2026-12-10"
   },
   {
