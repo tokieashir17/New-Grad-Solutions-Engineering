@@ -13,8 +13,8 @@
 - [Forward Deployed Engineering](#forward-deployed-engineering) (5)
 - [Implementation Engineering](#implementation-engineering) (11)
 - [Sales Engineering](#sales-engineering) (18)
-- [Solutions Engineering](#solutions-engineering) (13)
-- [Technical Consulting](#technical-consulting) (3)
+- [Solutions Engineering](#solutions-engineering) (14)
+- [Technical Consulting](#technical-consulting) (2)
 - [Technical Support Engineering](#technical-support-engineering) (5)
 
 - [How Long Postings Have Been Up](#how-long-postings-have-been-up)
@@ -31,6 +31,7 @@
 | Brex | GRC Engineer II | San Francisco, California, United States | Solutions Engineering | 2+ yrs | 7 days | [Apply](https://www.brex.com/careers/8980162002?gh_jid=8980162002) |
 | Brex | GRC Engineer II | Seattle, Washington, United States | Solutions Engineering | 2+ yrs | 7 days | [Apply](https://www.brex.com/careers/8980161002?gh_jid=8980161002) |
 | Brex | GRC Engineer II | New York, New York, United States | Solutions Engineering | 2+ yrs | 7 days | [Apply](https://www.brex.com/careers/8978901002?gh_jid=8978901002) |
+| GitLab | Solutions Architect - PubSec | Remote, United States | Solutions Engineering | Not stated | Today | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8988862002) |
 | Robinhood | Data Scientist Product, Corporate Strategy | Menlo Park, CA | Data Analytics | Not stated | Today | [Apply](https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149) |
 | Snowflake | Account Engineer | US-GA-Atlanta | Implementation Engineering | Not stated | 5 days | [Apply](https://jobs.ashbyhq.com/snowflake/7d81a1dc-eab3-4d97-89b8-a031c5a7e7e2) |
 | Datadog | Commercial Sales Engineer | Boston, Massachusetts, USA | Sales Engineering | Not stated | 1 day | [Apply](https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393) |
@@ -66,16 +67,15 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 | GitLab | Migration Engineer - GitLab Dedicated | Implementation Engineering | 6 weeks | 2026-11-05 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8710061002) |
 | Snowflake | Cloud Support Engineer - Japanese Speaking | Technical Support Engineering | 6 weeks | 2026-11-05 | [Apply](https://jobs.ashbyhq.com/snowflake/1e128d1a-b3d5-4ff3-8b34-60a81165d27f) |
 | Tailscale | Customer Reliability Engineer | Technical Support Engineering | 6 weeks | 2026-11-05 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4715160005) |
-| GitLab | Customer Success Engineer | Technical Consulting | 5 weeks | 2026-11-06 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8931347002) |
 | Nubank | Nu AI Core Summer PhD Research Internship | AI Deployment / Applied AI | 5 weeks | 2026-11-06 | [Apply](https://jobs.ashbyhq.com/nubank/3835ec58-5e5a-4bd4-a076-4a8f89490011) |
 | Elastic | Partner Solutions Architect | Technical Consulting | 5 weeks | 2026-11-10 | [Apply](https://jobs.elastic.co/jobs?gh_jid=8348532&gh_jid=8348532) |
 | Chainguard | Partner Sales Engineer - West | Solutions Engineering | 5 weeks | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/chainguard/jobs/4728389006) |
 | Contentful | Solution Engineer | Implementation Engineering | 5 weeks | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8259745) |
-| Contentful | Solution Engineer | Implementation Engineering | 5 weeks | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383644) |
 | Contentful | Solution Engineer | Implementation Engineering | 5 weeks | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383638) |
-| Contentful | Solution Engineer | Implementation Engineering | 5 weeks | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383636) |
+| Contentful | Solution Engineer | Implementation Engineering | 5 weeks | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383644) |
 | Contentful | Solution Engineer | Implementation Engineering | 5 weeks | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383603) |
 | Contentful | Solution Engineer | Implementation Engineering | 5 weeks | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8259743) |
+| Contentful | Solution Engineer | Implementation Engineering | 5 weeks | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383636) |
 | Tailscale | Developer Relations Engineer | Developer Advocacy | 4 weeks | 2026-11-14 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4754084005) |
 | Benchling | Solution Consultant - R&D | Sales Engineering | 4 weeks | 2026-11-17 | [Apply](https://jobs.ashbyhq.com/benchling/929b808c-06b6-4967-9d2b-91a4daf8392d) |
 | Snowflake | Commercial Solutions Engineer - Acquisition | Solutions Engineering | 4 weeks | 2026-11-17 | [Apply](https://jobs.ashbyhq.com/snowflake/f86b9707-4718-43ed-99b8-29913a9118fd) |
@@ -110,6 +110,7 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 | Carta | Tax Associate | Implementation Engineering | 2 days | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/carta/jobs/8203820003) |
 | LaunchDarkly | Demo Engineer | Sales Engineering | 2 days | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/launchdarkly/jobs/8234657003) |
 | Datadog | Commercial Sales Engineer | Sales Engineering | 1 day | 2026-12-16 | [Apply](https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393) |
+| GitLab | Solutions Architect - PubSec | Solutions Engineering | Today | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8988862002) |
 | Robinhood | Data Scientist Product, Corporate Strategy | Data Analytics | Today | 2026-12-17 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149) |
 
 ## AI Deployment / Applied AI
@@ -162,11 +163,11 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 | GitLab | Migration Engineer - GitLab Dedicated | Remote, United States | Not stated | Review | 6 weeks | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8710061002) |
 | Snowflake | Account Engineer | US-GA-Atlanta | Not stated | Review | 5 days | [Apply](https://jobs.ashbyhq.com/snowflake/7d81a1dc-eab3-4d97-89b8-a031c5a7e7e2) |
 | Contentful | Solution Engineer | San Francisco, California, United States | 3+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8259745) |
-| Contentful | Solution Engineer | Dallas, Texas, United States | 3+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383644) |
 | Contentful | Solution Engineer | Atlanta, Georgia, United States | 3+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383638) |
-| Contentful | Solution Engineer | Austin, Texas, United States | 3+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383636) |
+| Contentful | Solution Engineer | Dallas, Texas, United States | 3+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383644) |
 | Contentful | Solution Engineer | New York, New York, United States | 3+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383603) |
 | Contentful | Solution Engineer | Denver, Colorado, United States | 3+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8259743) |
+| Contentful | Solution Engineer | Austin, Texas, United States | 3+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383636) |
 
 ## Sales Engineering
 
@@ -202,6 +203,7 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 | Brex | GRC Engineer II | New York, New York, United States | 2+ yrs | Review | 7 days | [Apply](https://www.brex.com/careers/8978901002?gh_jid=8978901002) |
 | Chainguard | Partner Sales Engineer - West | United States - Remote | 5+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/chainguard/jobs/4728389006) |
 | GitLab | Solutions Architect - Federal | Remote, United States | Not stated | Review | 4 weeks | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8940485002) |
+| GitLab | Solutions Architect - PubSec | Remote, United States | Not stated | Review | Today | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8988862002) |
 | GitLab | Solutions Architect - SLED (East) | Remote, United States | Not stated | Review | 4 weeks | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8941364002) |
 | Databricks | Solutions Engineer | Chicago, Illinois | 2+ yrs | Review | 2 months | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8886944002) |
 | Snowflake | Cloud Support Engineer (Night Shift) | IN-Pune | 2+ yrs (preferred) | Review | 3 weeks | [Apply](https://jobs.ashbyhq.com/snowflake/86da04ed-74b3-4cde-aa86-98cb580f63a6) |
@@ -215,7 +217,6 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 |---|---|---|---|---|---|---|
 | Elastic | Partner Solutions Architect | Austin, TX | 0-2 yrs | Yes | 5 weeks | [Apply](https://jobs.elastic.co/jobs?gh_jid=8348532&gh_jid=8348532) |
 | Ramp | Technical Consultant, NetSuite \| Commercial | Remote (US) | Not stated | Review | 13 days | [Apply](https://jobs.ashbyhq.com/ramp/178290e1-ee61-43e1-8781-b82d00f77218) |
-| GitLab | Customer Success Engineer | Remote, United States | Not stated | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8931347002) |
 
 ## Technical Support Engineering
 

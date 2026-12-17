@@ -514,29 +514,6 @@
     "last_seen": "2026-12-17"
   },
   {
-    "id": "87e8d936dd0db47f",
-    "company": "Contentful",
-    "title": "Solution Engineer",
-    "category": "Implementation Engineering",
-    "location": "Dallas, Texas, United States",
-    "remote": false,
-    "early_career": false,
-    "experience": {
-      "min_years": 3,
-      "max_years": null,
-      "is_plus": true,
-      "is_required": false
-    },
-    "score": 10,
-    "signals": [
-      "Implementation Engineering"
-    ],
-    "url": "https://job-boards.greenhouse.io/contentful/jobs/8383644",
-    "source": "greenhouse",
-    "first_seen": "2026-11-12",
-    "last_seen": "2026-12-17"
-  },
-  {
     "id": "eddda721146f3b83",
     "company": "Contentful",
     "title": "Solution Engineer",
@@ -560,11 +537,11 @@
     "last_seen": "2026-12-17"
   },
   {
-    "id": "e5e180676a710944",
+    "id": "87e8d936dd0db47f",
     "company": "Contentful",
     "title": "Solution Engineer",
     "category": "Implementation Engineering",
-    "location": "Austin, Texas, United States",
+    "location": "Dallas, Texas, United States",
     "remote": false,
     "early_career": false,
     "experience": {
@@ -577,7 +554,7 @@
     "signals": [
       "Implementation Engineering"
     ],
-    "url": "https://job-boards.greenhouse.io/contentful/jobs/8383636",
+    "url": "https://job-boards.greenhouse.io/contentful/jobs/8383644",
     "source": "greenhouse",
     "first_seen": "2026-11-12",
     "last_seen": "2026-12-17"
@@ -624,6 +601,29 @@
       "Implementation Engineering"
     ],
     "url": "https://job-boards.greenhouse.io/contentful/jobs/8259743",
+    "source": "greenhouse",
+    "first_seen": "2026-11-12",
+    "last_seen": "2026-12-17"
+  },
+  {
+    "id": "e5e180676a710944",
+    "company": "Contentful",
+    "title": "Solution Engineer",
+    "category": "Implementation Engineering",
+    "location": "Austin, Texas, United States",
+    "remote": false,
+    "early_career": false,
+    "experience": {
+      "min_years": 3,
+      "max_years": null,
+      "is_plus": true,
+      "is_required": false
+    },
+    "score": 10,
+    "signals": [
+      "Implementation Engineering"
+    ],
+    "url": "https://job-boards.greenhouse.io/contentful/jobs/8383636",
     "source": "greenhouse",
     "first_seen": "2026-11-12",
     "last_seen": "2026-12-17"
@@ -1317,6 +1317,31 @@
     "last_seen": "2026-12-17"
   },
   {
+    "id": "12b2ec1a82d36b6f",
+    "company": "GitLab",
+    "title": "Solutions Architect - PubSec",
+    "category": "Solutions Engineering",
+    "location": "Remote, United States",
+    "remote": true,
+    "early_career": false,
+    "experience": {
+      "min_years": null,
+      "max_years": null,
+      "is_plus": false,
+      "is_required": false
+    },
+    "score": 12,
+    "signals": [
+      "Solutions Engineering",
+      "Sales Engineering",
+      "Technical Consulting"
+    ],
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988862002",
+    "source": "greenhouse",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17"
+  },
+  {
     "id": "7965582f3d4a5914",
     "company": "GitLab",
     "title": "Solutions Architect - SLED (East)",
@@ -1482,30 +1507,6 @@
     "url": "https://jobs.elastic.co/jobs?gh_jid=8348532&gh_jid=8348532",
     "source": "greenhouse",
     "first_seen": "2026-11-10",
-    "last_seen": "2026-12-17"
-  },
-  {
-    "id": "14d46eebefe386bf",
-    "company": "GitLab",
-    "title": "Customer Success Engineer",
-    "category": "Technical Consulting",
-    "location": "Remote, United States",
-    "remote": true,
-    "early_career": false,
-    "experience": {
-      "min_years": null,
-      "max_years": null,
-      "is_plus": false,
-      "is_required": false
-    },
-    "score": 12,
-    "signals": [
-      "Technical Consulting",
-      "Customer Success Engineering"
-    ],
-    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8931347002",
-    "source": "greenhouse",
-    "first_seen": "2026-11-06",
     "last_seen": "2026-12-17"
   },
   {
