@@ -375,29 +375,6 @@
     "last_seen": "2026-12-18"
   },
   {
-    "id": "309a6aeeb62c454a",
-    "company": "Flexport",
-    "title": "Rotational Development Program",
-    "category": "Forward Deployed Engineering",
-    "location": "Chicago, Illinois, United States; Los Angeles, California, United States",
-    "remote": false,
-    "early_career": false,
-    "experience": {
-      "min_years": null,
-      "max_years": null,
-      "is_plus": false,
-      "is_required": false
-    },
-    "score": 10,
-    "signals": [
-      "Forward Deployed Engineering"
-    ],
-    "url": "https://job-boards.greenhouse.io/flexport/jobs/8172300",
-    "source": "greenhouse",
-    "first_seen": "2026-09-28",
-    "last_seen": "2026-12-18"
-  },
-  {
     "id": "203152b05ead11b5",
     "company": "Flexport",
     "title": "Rotational Development Program",
@@ -441,6 +418,29 @@
     "url": "https://job-boards.greenhouse.io/flexport/jobs/8353044",
     "source": "greenhouse",
     "first_seen": "2026-11-04",
+    "last_seen": "2026-12-18"
+  },
+  {
+    "id": "309a6aeeb62c454a",
+    "company": "Flexport",
+    "title": "Rotational Development Program",
+    "category": "Forward Deployed Engineering",
+    "location": "Chicago, Illinois, United States; Los Angeles, California, United States",
+    "remote": false,
+    "early_career": false,
+    "experience": {
+      "min_years": null,
+      "max_years": null,
+      "is_plus": false,
+      "is_required": false
+    },
+    "score": 10,
+    "signals": [
+      "Forward Deployed Engineering"
+    ],
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8172300",
+    "source": "greenhouse",
+    "first_seen": "2026-09-28",
     "last_seen": "2026-12-18"
   },
   {
@@ -491,6 +491,29 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "6529a46988a84b8b",
+    "company": "Contentful",
+    "title": "Solution Engineer",
+    "category": "Implementation Engineering",
+    "location": "San Francisco, California, United States",
+    "remote": false,
+    "early_career": false,
+    "experience": {
+      "min_years": 3,
+      "max_years": null,
+      "is_plus": true,
+      "is_required": false
+    },
+    "score": 10,
+    "signals": [
+      "Implementation Engineering"
+    ],
+    "url": "https://job-boards.greenhouse.io/contentful/jobs/8259745",
+    "source": "greenhouse",
+    "first_seen": "2026-11-12",
+    "last_seen": "2026-12-18"
+  },
+  {
     "id": "eddda721146f3b83",
     "company": "Contentful",
     "title": "Solution Engineer",
@@ -514,11 +537,11 @@
     "last_seen": "2026-12-18"
   },
   {
-    "id": "07da127fd04f1fa4",
+    "id": "87e8d936dd0db47f",
     "company": "Contentful",
     "title": "Solution Engineer",
     "category": "Implementation Engineering",
-    "location": "Denver, Colorado, United States",
+    "location": "Dallas, Texas, United States",
     "remote": false,
     "early_career": false,
     "experience": {
@@ -531,30 +554,7 @@
     "signals": [
       "Implementation Engineering"
     ],
-    "url": "https://job-boards.greenhouse.io/contentful/jobs/8259743",
-    "source": "greenhouse",
-    "first_seen": "2026-11-12",
-    "last_seen": "2026-12-18"
-  },
-  {
-    "id": "6529a46988a84b8b",
-    "company": "Contentful",
-    "title": "Solution Engineer",
-    "category": "Implementation Engineering",
-    "location": "San Francisco, California, United States",
-    "remote": false,
-    "early_career": false,
-    "experience": {
-      "min_years": 3,
-      "max_years": null,
-      "is_plus": true,
-      "is_required": false
-    },
-    "score": 10,
-    "signals": [
-      "Implementation Engineering"
-    ],
-    "url": "https://job-boards.greenhouse.io/contentful/jobs/8259745",
+    "url": "https://job-boards.greenhouse.io/contentful/jobs/8383644",
     "source": "greenhouse",
     "first_seen": "2026-11-12",
     "last_seen": "2026-12-18"
@@ -583,6 +583,29 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "07da127fd04f1fa4",
+    "company": "Contentful",
+    "title": "Solution Engineer",
+    "category": "Implementation Engineering",
+    "location": "Denver, Colorado, United States",
+    "remote": false,
+    "early_career": false,
+    "experience": {
+      "min_years": 3,
+      "max_years": null,
+      "is_plus": true,
+      "is_required": false
+    },
+    "score": 10,
+    "signals": [
+      "Implementation Engineering"
+    ],
+    "url": "https://job-boards.greenhouse.io/contentful/jobs/8259743",
+    "source": "greenhouse",
+    "first_seen": "2026-11-12",
+    "last_seen": "2026-12-18"
+  },
+  {
     "id": "e5e180676a710944",
     "company": "Contentful",
     "title": "Solution Engineer",
@@ -601,29 +624,6 @@
       "Implementation Engineering"
     ],
     "url": "https://job-boards.greenhouse.io/contentful/jobs/8383636",
-    "source": "greenhouse",
-    "first_seen": "2026-11-12",
-    "last_seen": "2026-12-18"
-  },
-  {
-    "id": "87e8d936dd0db47f",
-    "company": "Contentful",
-    "title": "Solution Engineer",
-    "category": "Implementation Engineering",
-    "location": "Dallas, Texas, United States",
-    "remote": false,
-    "early_career": false,
-    "experience": {
-      "min_years": 3,
-      "max_years": null,
-      "is_plus": true,
-      "is_required": false
-    },
-    "score": 10,
-    "signals": [
-      "Implementation Engineering"
-    ],
-    "url": "https://job-boards.greenhouse.io/contentful/jobs/8383644",
     "source": "greenhouse",
     "first_seen": "2026-11-12",
     "last_seen": "2026-12-18"
@@ -1175,6 +1175,29 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "9c6e65556938fe52",
+    "company": "Brex",
+    "title": "GRC Engineer II",
+    "category": "Solutions Engineering",
+    "location": "San Francisco, California, United States",
+    "remote": true,
+    "early_career": false,
+    "experience": {
+      "min_years": 2,
+      "max_years": null,
+      "is_plus": true,
+      "is_required": true
+    },
+    "score": 12,
+    "signals": [
+      "Solutions Engineering"
+    ],
+    "url": "https://www.brex.com/careers/8980162002?gh_jid=8980162002",
+    "source": "greenhouse",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-18"
+  },
+  {
     "id": "6241884308560985",
     "company": "Brex",
     "title": "GRC Engineer II",
@@ -1216,29 +1239,6 @@
       "Solutions Engineering"
     ],
     "url": "https://www.brex.com/careers/8978901002?gh_jid=8978901002",
-    "source": "greenhouse",
-    "first_seen": "2026-12-10",
-    "last_seen": "2026-12-18"
-  },
-  {
-    "id": "9c6e65556938fe52",
-    "company": "Brex",
-    "title": "GRC Engineer II",
-    "category": "Solutions Engineering",
-    "location": "San Francisco, California, United States",
-    "remote": true,
-    "early_career": false,
-    "experience": {
-      "min_years": 2,
-      "max_years": null,
-      "is_plus": true,
-      "is_required": true
-    },
-    "score": 12,
-    "signals": [
-      "Solutions Engineering"
-    ],
-    "url": "https://www.brex.com/careers/8980162002?gh_jid=8980162002",
     "source": "greenhouse",
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-18"
