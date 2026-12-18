@@ -306,6 +306,29 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "dd0320d0c89762c0",
+    "company": "Tanium",
+    "title": "AI Data Scientist Intern - Summer 2027",
+    "category": "Data Analytics",
+    "location": "Durham, NC (Hybrid); Emeryville, CA (Hybrid)",
+    "remote": false,
+    "early_career": false,
+    "experience": {
+      "min_years": null,
+      "max_years": null,
+      "is_plus": false,
+      "is_required": false
+    },
+    "score": 10,
+    "signals": [
+      "Data Analytics"
+    ],
+    "url": "https://job-boards.greenhouse.io/tanium/jobs/8176472",
+    "source": "greenhouse",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18"
+  },
+  {
     "id": "d2f0495d48fdf59e",
     "company": "Figma",
     "title": "Developer Advocate, Payload",
@@ -375,6 +398,29 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "309a6aeeb62c454a",
+    "company": "Flexport",
+    "title": "Rotational Development Program",
+    "category": "Forward Deployed Engineering",
+    "location": "Chicago, Illinois, United States; Los Angeles, California, United States",
+    "remote": false,
+    "early_career": false,
+    "experience": {
+      "min_years": null,
+      "max_years": null,
+      "is_plus": false,
+      "is_required": false
+    },
+    "score": 10,
+    "signals": [
+      "Forward Deployed Engineering"
+    ],
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8172300",
+    "source": "greenhouse",
+    "first_seen": "2026-09-28",
+    "last_seen": "2026-12-18"
+  },
+  {
     "id": "203152b05ead11b5",
     "company": "Flexport",
     "title": "Rotational Development Program",
@@ -418,29 +464,6 @@
     "url": "https://job-boards.greenhouse.io/flexport/jobs/8353044",
     "source": "greenhouse",
     "first_seen": "2026-11-04",
-    "last_seen": "2026-12-18"
-  },
-  {
-    "id": "309a6aeeb62c454a",
-    "company": "Flexport",
-    "title": "Rotational Development Program",
-    "category": "Forward Deployed Engineering",
-    "location": "Chicago, Illinois, United States; Los Angeles, California, United States",
-    "remote": false,
-    "early_career": false,
-    "experience": {
-      "min_years": null,
-      "max_years": null,
-      "is_plus": false,
-      "is_required": false
-    },
-    "score": 10,
-    "signals": [
-      "Forward Deployed Engineering"
-    ],
-    "url": "https://job-boards.greenhouse.io/flexport/jobs/8172300",
-    "source": "greenhouse",
-    "first_seen": "2026-09-28",
     "last_seen": "2026-12-18"
   },
   {
@@ -652,30 +675,6 @@
     "last_seen": "2026-12-18"
   },
   {
-    "id": "d73bf292b3fb20f3",
-    "company": "GitLab",
-    "title": "Professional Services Technical Architect - West",
-    "category": "Implementation Engineering",
-    "location": "Remote, United States",
-    "remote": true,
-    "early_career": true,
-    "experience": {
-      "min_years": null,
-      "max_years": null,
-      "is_plus": false,
-      "is_required": false
-    },
-    "score": 17,
-    "signals": [
-      "Implementation Engineering",
-      "associate"
-    ],
-    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8857335002",
-    "source": "greenhouse",
-    "first_seen": "2026-11-20",
-    "last_seen": "2026-12-18"
-  },
-  {
     "id": "c17ce3a2f9dbd3fc",
     "company": "Snowflake",
     "title": "Account Engineer",
@@ -696,6 +695,30 @@
     "url": "https://jobs.ashbyhq.com/snowflake/7d81a1dc-eab3-4d97-89b8-a031c5a7e7e2",
     "source": "ashby",
     "first_seen": "2026-12-12",
+    "last_seen": "2026-12-18"
+  },
+  {
+    "id": "867041b84777ec45",
+    "company": "Snowflake",
+    "title": "Associate Account Engineer",
+    "category": "Implementation Engineering",
+    "location": "US-CA-Menlo Park; Portland, OR; US-GA-Atlanta; US-CO-Denver; Salt Lake City, UT",
+    "remote": false,
+    "early_career": true,
+    "experience": {
+      "min_years": null,
+      "max_years": null,
+      "is_plus": false,
+      "is_required": false
+    },
+    "score": 15,
+    "signals": [
+      "Implementation Engineering",
+      "associate"
+    ],
+    "url": "https://jobs.ashbyhq.com/snowflake/2b0155a2-5491-4451-b2fa-5a4354d87e68",
+    "source": "ashby",
+    "first_seen": "2026-12-18",
     "last_seen": "2026-12-18"
   },
   {
@@ -1175,29 +1198,6 @@
     "last_seen": "2026-12-18"
   },
   {
-    "id": "9c6e65556938fe52",
-    "company": "Brex",
-    "title": "GRC Engineer II",
-    "category": "Solutions Engineering",
-    "location": "San Francisco, California, United States",
-    "remote": true,
-    "early_career": false,
-    "experience": {
-      "min_years": 2,
-      "max_years": null,
-      "is_plus": true,
-      "is_required": true
-    },
-    "score": 12,
-    "signals": [
-      "Solutions Engineering"
-    ],
-    "url": "https://www.brex.com/careers/8980162002?gh_jid=8980162002",
-    "source": "greenhouse",
-    "first_seen": "2026-12-10",
-    "last_seen": "2026-12-18"
-  },
-  {
     "id": "6241884308560985",
     "company": "Brex",
     "title": "GRC Engineer II",
@@ -1239,6 +1239,29 @@
       "Solutions Engineering"
     ],
     "url": "https://www.brex.com/careers/8978901002?gh_jid=8978901002",
+    "source": "greenhouse",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-18"
+  },
+  {
+    "id": "9c6e65556938fe52",
+    "company": "Brex",
+    "title": "GRC Engineer II",
+    "category": "Solutions Engineering",
+    "location": "San Francisco, California, United States",
+    "remote": true,
+    "early_career": false,
+    "experience": {
+      "min_years": 2,
+      "max_years": null,
+      "is_plus": true,
+      "is_required": true
+    },
+    "score": 12,
+    "signals": [
+      "Solutions Engineering"
+    ],
+    "url": "https://www.brex.com/careers/8980162002?gh_jid=8980162002",
     "source": "greenhouse",
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-18"
@@ -1645,6 +1668,29 @@
     "url": "https://job-boards.greenhouse.io/tailscale/jobs/4715160005",
     "source": "greenhouse",
     "first_seen": "2026-11-05",
+    "last_seen": "2026-12-18"
+  },
+  {
+    "id": "58285c5d5e0a54c6",
+    "company": "Twilio",
+    "title": "Technical Support Engineer 3",
+    "category": "Technical Support Engineering",
+    "location": "Remote - US",
+    "remote": true,
+    "early_career": false,
+    "experience": {
+      "min_years": 3,
+      "max_years": null,
+      "is_plus": true,
+      "is_required": false
+    },
+    "score": 12,
+    "signals": [
+      "Technical Support Engineering"
+    ],
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8484656",
+    "source": "greenhouse",
+    "first_seen": "2026-12-18",
     "last_seen": "2026-12-18"
   }
 ]

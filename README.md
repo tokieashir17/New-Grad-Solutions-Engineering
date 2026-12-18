@@ -3,19 +3,19 @@
 > Automatically updated job listings for early-career Solutions Engineering, Sales Engineering, Forward Deployed Engineering, Associate Solutions Architect, Applied AI, Customer Success Engineering, Developer Advocacy, Technical Support, Partner Engineering, Data Analytics, and related roles.
 
 **Last updated:** 2026-12-18  
-**Matching jobs:** 70
+**Matching jobs:** 72
 
 ## Categories
 
 - [AI Deployment / Applied AI](#ai-deployment--applied-ai) (4)
-- [Data Analytics](#data-analytics) (9)
+- [Data Analytics](#data-analytics) (10)
 - [Developer Advocacy](#developer-advocacy) (2)
 - [Forward Deployed Engineering](#forward-deployed-engineering) (5)
 - [Implementation Engineering](#implementation-engineering) (11)
 - [Sales Engineering](#sales-engineering) (18)
 - [Solutions Engineering](#solutions-engineering) (14)
 - [Technical Consulting](#technical-consulting) (2)
-- [Technical Support Engineering](#technical-support-engineering) (5)
+- [Technical Support Engineering](#technical-support-engineering) (6)
 
 - [How Long Postings Have Been Up](#how-long-postings-have-been-up)
 
@@ -25,13 +25,16 @@
 |---|---|---|---|---|---|---|
 | LaunchDarkly | Demo Engineer | Remote - US Central | Sales Engineering | Not stated | 3 days | [Apply](https://job-boards.greenhouse.io/launchdarkly/jobs/8234657003) |
 | WorkOS | Sales Development Engineer | San Francisco; New York City; Remote | Solutions Engineering | 1-2 yrs | 6 days | [Apply](https://jobs.ashbyhq.com/workos/0b8ebc20-37a2-484a-9220-ce1679764b08) |
+| Snowflake | Associate Account Engineer | US-CA-Menlo Park; Portland, OR; US-GA-Atlanta; US-CO-Denver; Salt Lake City, UT | Implementation Engineering | Not stated | Today | [Apply](https://jobs.ashbyhq.com/snowflake/2b0155a2-5491-4451-b2fa-5a4354d87e68) |
 | Carta | Tax Associate | San Francisco, CA; Sandy, UT; New York, NY; Seattle, WA | Implementation Engineering | Not stated | 3 days | [Apply](https://job-boards.greenhouse.io/carta/jobs/8203820003) |
 | Dataiku | Sales Engineer (East) | United States, Remote | Sales Engineering | Not stated | 7 days | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/6275323004) |
 | UiPath | Public Sector Sales Executive | Remote-Virginia | Implementation Engineering | 4+ yrs (preferred) | 6 days | [Apply](https://jobs.ashbyhq.com/uipath/daf0d331-b1ff-437d-8bd0-acaa842fcddf) |
 | GitLab | Solutions Architect - PubSec | Remote, United States | Solutions Engineering | Not stated | 1 day | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8988862002) |
+| Twilio | Technical Support Engineer 3 | Remote - US | Technical Support Engineering | 3+ yrs (preferred) | Today | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8484656) |
 | Robinhood | Data Scientist Product, Corporate Strategy | Menlo Park, CA | Data Analytics | Not stated | 1 day | [Apply](https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149) |
 | Snowflake | Account Engineer | US-GA-Atlanta | Implementation Engineering | Not stated | 6 days | [Apply](https://jobs.ashbyhq.com/snowflake/7d81a1dc-eab3-4d97-89b8-a031c5a7e7e2) |
 | Datadog | Commercial Sales Engineer | Boston, Massachusetts, USA | Sales Engineering | Not stated | 2 days | [Apply](https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393) |
+| Tanium | AI Data Scientist Intern - Summer 2027 | Durham, NC (Hybrid); Emeryville, CA (Hybrid) | Data Analytics | Not stated | Today | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8176472) |
 
 ## How Long Postings Have Been Up
 
@@ -41,8 +44,8 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 |---|---|---|---|---|---|
 | Block | Software Engineer, Finance Applications | Solutions Engineering | 2 months | 2026-09-28 | [Apply](http://block.xyz/careers/jobs/4901418008?gh_jid=4901418008) |
 | Datadog | Commercial Sales Engineer 2 (AMER - West) | Sales Engineering | 2 months | 2026-09-28 | [Apply](https://careers.datadoghq.com/detail/8053714/?gh_jid=8053714) |
-| Flexport | Rotational Development Program | Forward Deployed Engineering | 2 months | 2026-09-28 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8224715) |
 | Flexport | Rotational Development Program | Forward Deployed Engineering | 2 months | 2026-09-28 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8172300) |
+| Flexport | Rotational Development Program | Forward Deployed Engineering | 2 months | 2026-09-28 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8224715) |
 | Samsara | Sales Engineer, SE Desk (French Bilingual) | Sales Engineering | 2 months | 2026-09-28 | [Apply](https://www.samsara.com/company/careers/roles/7624120?gh_jid=7624120) |
 | Samsara | Sales Engineer, SE Desk - Mid West | Sales Engineering | 2 months | 2026-09-28 | [Apply](https://www.samsara.com/company/careers/roles/7311761?gh_jid=7311761) |
 | Samsara | Sales Engineer, SE Desk - Northeast | Sales Engineering | 2 months | 2026-09-28 | [Apply](https://www.samsara.com/company/careers/roles/7311741?gh_jid=7311741) |
@@ -81,7 +84,6 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 | Intercom | Technical Support Engineer | Technical Support Engineering | 4 weeks | 2026-11-19 | [Apply](https://job-boards.greenhouse.io/intercom/jobs/7122157) |
 | Benchling | AI GTM Specialist, Model Hub | Sales Engineering | 4 weeks | 2026-11-20 | [Apply](https://jobs.ashbyhq.com/benchling/89a58a83-82ee-4d9f-8d9d-a8056af04531) |
 | Chainguard | Commercial Sales Engineer- West | Sales Engineering | 4 weeks | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/chainguard/jobs/4730575006) |
-| GitLab | Professional Services Technical Architect - West | Implementation Engineering | 4 weeks | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8857335002) |
 | Coinbase | Analytics Engineer Intern | Data Analytics | 3 weeks | 2026-11-21 | [Apply](https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471) |
 | Coinbase | People Analytics Intern | Data Analytics | 3 weeks | 2026-11-21 | [Apply](https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517) |
 | Databricks | Data Science Intern (2027 Start) | Data Analytics | 3 weeks | 2026-11-21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002) |
@@ -97,9 +99,9 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 | Snowflake | AI Deployment Strategist | AI Deployment / Applied AI | 2 weeks | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/snowflake/1ffb26ad-9459-4eef-bf85-944abe55ee77) |
 | CircleCI | Support Engineer | Technical Support Engineering | 10 days | 2026-12-08 | [Apply](http://www.circleci.com/careers/jobs/8950379002/?gh_jid=8950379002) |
 | Coinbase | Data Analytics Engineer | Data Analytics | 9 days | 2026-12-09 | [Apply](https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396) |
-| Brex | GRC Engineer II | Solutions Engineering | 8 days | 2026-12-10 | [Apply](https://www.brex.com/careers/8980162002?gh_jid=8980162002) |
 | Brex | GRC Engineer II | Solutions Engineering | 8 days | 2026-12-10 | [Apply](https://www.brex.com/careers/8980161002?gh_jid=8980161002) |
 | Brex | GRC Engineer II | Solutions Engineering | 8 days | 2026-12-10 | [Apply](https://www.brex.com/careers/8978901002?gh_jid=8978901002) |
+| Brex | GRC Engineer II | Solutions Engineering | 8 days | 2026-12-10 | [Apply](https://www.brex.com/careers/8980162002?gh_jid=8980162002) |
 | Dataiku | Sales Engineer (East) | Sales Engineering | 7 days | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/6275323004) |
 | Snowflake | Account Engineer | Implementation Engineering | 6 days | 2026-12-12 | [Apply](https://jobs.ashbyhq.com/snowflake/7d81a1dc-eab3-4d97-89b8-a031c5a7e7e2) |
 | UiPath | Public Sector Sales Executive | Implementation Engineering | 6 days | 2026-12-12 | [Apply](https://jobs.ashbyhq.com/uipath/daf0d331-b1ff-437d-8bd0-acaa842fcddf) |
@@ -109,6 +111,9 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 | Datadog | Commercial Sales Engineer | Sales Engineering | 2 days | 2026-12-16 | [Apply](https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393) |
 | GitLab | Solutions Architect - PubSec | Solutions Engineering | 1 day | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8988862002) |
 | Robinhood | Data Scientist Product, Corporate Strategy | Data Analytics | 1 day | 2026-12-17 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149) |
+| Snowflake | Associate Account Engineer | Implementation Engineering | Today | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/snowflake/2b0155a2-5491-4451-b2fa-5a4354d87e68) |
+| Tanium | AI Data Scientist Intern - Summer 2027 | Data Analytics | Today | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8176472) |
+| Twilio | Technical Support Engineer 3 | Technical Support Engineering | Today | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8484656) |
 
 ## AI Deployment / Applied AI
 
@@ -132,6 +137,7 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 | Figma | PhD Intern, Data Science (2027) | San Francisco, CA • New York, NY | Not stated | Review | 3 weeks | [Apply](https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004) |
 | Robinhood | Data Scientist Product, Corporate Strategy | Menlo Park, CA | Not stated | Review | 1 day | [Apply](https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149) |
 | Elastic | Analytics Engineer, HR Analytics | United States | 2+ yrs | Review | 3 weeks | [Apply](https://jobs.elastic.co/jobs?gh_jid=8244449&gh_jid=8244449) |
+| Tanium | AI Data Scientist Intern - Summer 2027 | Durham, NC (Hybrid); Emeryville, CA (Hybrid) | Not stated | Review | Today | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8176472) |
 
 ## Developer Advocacy
 
@@ -146,15 +152,15 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 |---|---|---|---|---|---|---|
 | Coinbase | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY | Not stated | Review | 2 months | [Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
 | Hex | Product Expert | New York; Remote - US; San Francisco | 2+ yrs | Review | 2 months | [Apply](https://jobs.ashbyhq.com/hex/b2c81c35-8f47-46f0-b0c7-cab734109c19) |
+| Flexport | Rotational Development Program | Chicago, Illinois, United States; Los Angeles, California, United States | Not stated | Review | 2 months | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8172300) |
 | Flexport | Rotational Development Program | Los Angeles, California, United States; New York City, New York, United States | Not stated | Review | 2 months | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8224715) |
 | Flexport | Rotational Development Program | Atlanta, Georgia, United States; Dallas, Texas, United States | Not stated | Review | 6 weeks | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8353044) |
-| Flexport | Rotational Development Program | Chicago, Illinois, United States; Los Angeles, California, United States | Not stated | Review | 2 months | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8172300) |
 
 ## Implementation Engineering
 
 | Company | Role | Location | Experience | Early Career | Posted | Apply |
 |---|---|---|---|---|---|---|
-| GitLab | Professional Services Technical Architect - West | Remote, United States | Not stated | Yes | 4 weeks | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8857335002) |
+| Snowflake | Associate Account Engineer | US-CA-Menlo Park; Portland, OR; US-GA-Atlanta; US-CO-Denver; Salt Lake City, UT | Not stated | Yes | Today | [Apply](https://jobs.ashbyhq.com/snowflake/2b0155a2-5491-4451-b2fa-5a4354d87e68) |
 | Carta | Tax Associate | San Francisco, CA; Sandy, UT; New York, NY; Seattle, WA | Not stated | Yes | 3 days | [Apply](https://job-boards.greenhouse.io/carta/jobs/8203820003) |
 | UiPath | Public Sector Sales Executive | Remote-Virginia | 4+ yrs (preferred) | Review | 6 days | [Apply](https://jobs.ashbyhq.com/uipath/daf0d331-b1ff-437d-8bd0-acaa842fcddf) |
 | GitLab | Migration Engineer - GitLab Dedicated | Remote, United States | Not stated | Review | 6 weeks | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8710061002) |
@@ -195,9 +201,9 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 |---|---|---|---|---|---|---|
 | WorkOS | Sales Development Engineer | San Francisco; New York City; Remote | 1-2 yrs | Yes | 6 days | [Apply](https://jobs.ashbyhq.com/workos/0b8ebc20-37a2-484a-9220-ce1679764b08) |
 | Block | Software Engineer, Finance Applications | Bay Area, CA, United States of America | Not stated | Review | 2 months | [Apply](http://block.xyz/careers/jobs/4901418008?gh_jid=4901418008) |
-| Brex | GRC Engineer II | San Francisco, California, United States | 2+ yrs | Review | 8 days | [Apply](https://www.brex.com/careers/8980162002?gh_jid=8980162002) |
 | Brex | GRC Engineer II | Seattle, Washington, United States | 2+ yrs | Review | 8 days | [Apply](https://www.brex.com/careers/8980161002?gh_jid=8980161002) |
 | Brex | GRC Engineer II | New York, New York, United States | 2+ yrs | Review | 8 days | [Apply](https://www.brex.com/careers/8978901002?gh_jid=8978901002) |
+| Brex | GRC Engineer II | San Francisco, California, United States | 2+ yrs | Review | 8 days | [Apply](https://www.brex.com/careers/8980162002?gh_jid=8980162002) |
 | Chainguard | Partner Sales Engineer - West | United States - Remote | 5+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/chainguard/jobs/4728389006) |
 | GitLab | Solutions Architect - Federal | Remote, United States | Not stated | Review | 4 weeks | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8940485002) |
 | GitLab | Solutions Architect - PubSec | Remote, United States | Not stated | Review | 1 day | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8988862002) |
@@ -223,6 +229,7 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 | CircleCI | Support Engineer | Remote; Remote United States | 2 yrs | Review | 10 days | [Apply](http://www.circleci.com/careers/jobs/8950379002/?gh_jid=8950379002) |
 | Intercom | Technical Support Engineer | Chicago, Illinois | 2+ yrs | Review | 4 weeks | [Apply](https://job-boards.greenhouse.io/intercom/jobs/7122157) |
 | Tailscale | Customer Reliability Engineer | Remote (United States) | Not stated | Review | 6 weeks | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4715160005) |
+| Twilio | Technical Support Engineer 3 | Remote - US | 3+ yrs (preferred) | Review | Today | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8484656) |
 | Snowflake | Cloud Support Engineer - Japanese Speaking | CA-Ontario-Toronto | Not stated | Review | 6 weeks | [Apply](https://jobs.ashbyhq.com/snowflake/1e128d1a-b3d5-4ff3-8b34-60a81165d27f) |
 
 ---
