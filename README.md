@@ -41,8 +41,8 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 |---|---|---|---|---|---|
 | Block | Software Engineer, Finance Applications | Solutions Engineering | 2 months | 2026-09-28 | [Apply](http://block.xyz/careers/jobs/4901418008?gh_jid=4901418008) |
 | Datadog | Commercial Sales Engineer 2 (AMER - West) | Sales Engineering | 2 months | 2026-09-28 | [Apply](https://careers.datadoghq.com/detail/8053714/?gh_jid=8053714) |
-| Flexport | Rotational Development Program | Forward Deployed Engineering | 2 months | 2026-09-28 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8224715) |
 | Flexport | Rotational Development Program | Forward Deployed Engineering | 2 months | 2026-09-28 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8172300) |
+| Flexport | Rotational Development Program | Forward Deployed Engineering | 2 months | 2026-09-28 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8224715) |
 | Samsara | Sales Engineer, SE Desk (French Bilingual) | Sales Engineering | 2 months | 2026-09-28 | [Apply](https://www.samsara.com/company/careers/roles/7624120?gh_jid=7624120) |
 | Samsara | Sales Engineer, SE Desk - Mid West | Sales Engineering | 2 months | 2026-09-28 | [Apply](https://www.samsara.com/company/careers/roles/7311761?gh_jid=7311761) |
 | Samsara | Sales Engineer, SE Desk - Northeast | Sales Engineering | 2 months | 2026-09-28 | [Apply](https://www.samsara.com/company/careers/roles/7311741?gh_jid=7311741) |
@@ -67,12 +67,12 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 | Nubank | Nu AI Core Summer PhD Research Internship | AI Deployment / Applied AI | 6 weeks | 2026-11-06 | [Apply](https://jobs.ashbyhq.com/nubank/3835ec58-5e5a-4bd4-a076-4a8f89490011) |
 | Elastic | Partner Solutions Architect | Technical Consulting | 5 weeks | 2026-11-10 | [Apply](https://jobs.elastic.co/jobs?gh_jid=8348532&gh_jid=8348532) |
 | Chainguard | Partner Sales Engineer - West | Solutions Engineering | 5 weeks | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/chainguard/jobs/4728389006) |
-| Contentful | Solution Engineer | Implementation Engineering | 5 weeks | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383638) |
-| Contentful | Solution Engineer | Implementation Engineering | 5 weeks | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8259743) |
 | Contentful | Solution Engineer | Implementation Engineering | 5 weeks | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8259745) |
-| Contentful | Solution Engineer | Implementation Engineering | 5 weeks | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383603) |
-| Contentful | Solution Engineer | Implementation Engineering | 5 weeks | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383636) |
+| Contentful | Solution Engineer | Implementation Engineering | 5 weeks | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383638) |
 | Contentful | Solution Engineer | Implementation Engineering | 5 weeks | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383644) |
+| Contentful | Solution Engineer | Implementation Engineering | 5 weeks | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383603) |
+| Contentful | Solution Engineer | Implementation Engineering | 5 weeks | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8259743) |
+| Contentful | Solution Engineer | Implementation Engineering | 5 weeks | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383636) |
 | Tailscale | Developer Relations Engineer | Developer Advocacy | 5 weeks | 2026-11-14 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4754084005) |
 | Benchling | Solution Consultant - R&D | Sales Engineering | 4 weeks | 2026-11-17 | [Apply](https://jobs.ashbyhq.com/benchling/929b808c-06b6-4967-9d2b-91a4daf8392d) |
 | Snowflake | Commercial Solutions Engineer - Acquisition | Solutions Engineering | 4 weeks | 2026-11-17 | [Apply](https://jobs.ashbyhq.com/snowflake/f86b9707-4718-43ed-99b8-29913a9118fd) |
@@ -150,9 +150,9 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 |---|---|---|---|---|---|---|
 | Coinbase | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY | Not stated | Review | 2 months | [Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
 | Hex | Product Expert | New York; Remote - US; San Francisco | 2+ yrs | Review | 2 months | [Apply](https://jobs.ashbyhq.com/hex/b2c81c35-8f47-46f0-b0c7-cab734109c19) |
+| Flexport | Rotational Development Program | Chicago, Illinois, United States; Los Angeles, California, United States | Not stated | Review | 2 months | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8172300) |
 | Flexport | Rotational Development Program | Atlanta, Georgia, United States; Dallas, Texas, United States | Not stated | Review | 6 weeks | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8353044) |
 | Flexport | Rotational Development Program | Los Angeles, California, United States; New York City, New York, United States | Not stated | Review | 2 months | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8224715) |
-| Flexport | Rotational Development Program | Chicago, Illinois, United States; Los Angeles, California, United States | Not stated | Review | 2 months | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8172300) |
 
 ## Implementation Engineering
 
@@ -163,12 +163,12 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 | UiPath | Public Sector Sales Executive | Remote-Virginia | 4+ yrs (preferred) | Review | 8 days | [Apply](https://jobs.ashbyhq.com/uipath/daf0d331-b1ff-437d-8bd0-acaa842fcddf) |
 | GitLab | Migration Engineer - GitLab Dedicated | Remote, United States | Not stated | Review | 6 weeks | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8710061002) |
 | Snowflake | Account Engineer | US-GA-Atlanta | Not stated | Review | 8 days | [Apply](https://jobs.ashbyhq.com/snowflake/7d81a1dc-eab3-4d97-89b8-a031c5a7e7e2) |
-| Contentful | Solution Engineer | Atlanta, Georgia, United States | 3+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383638) |
-| Contentful | Solution Engineer | Denver, Colorado, United States | 3+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8259743) |
 | Contentful | Solution Engineer | San Francisco, California, United States | 3+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8259745) |
-| Contentful | Solution Engineer | New York, New York, United States | 3+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383603) |
-| Contentful | Solution Engineer | Austin, Texas, United States | 3+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383636) |
+| Contentful | Solution Engineer | Atlanta, Georgia, United States | 3+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383638) |
 | Contentful | Solution Engineer | Dallas, Texas, United States | 3+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383644) |
+| Contentful | Solution Engineer | New York, New York, United States | 3+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383603) |
+| Contentful | Solution Engineer | Denver, Colorado, United States | 3+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8259743) |
+| Contentful | Solution Engineer | Austin, Texas, United States | 3+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/contentful/jobs/8383636) |
 
 ## Sales Engineering
 
