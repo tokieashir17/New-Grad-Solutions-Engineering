@@ -41,8 +41,8 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 |---|---|---|---|---|---|
 | Block | Software Engineer, Finance Applications | Solutions Engineering | 2 months | 2026-09-28 | [Apply](http://block.xyz/careers/jobs/4901418008?gh_jid=4901418008) |
 | Datadog | Commercial Sales Engineer 2 (AMER - West) | Sales Engineering | 2 months | 2026-09-28 | [Apply](https://careers.datadoghq.com/detail/8053714/?gh_jid=8053714) |
-| Flexport | Rotational Development Program | Forward Deployed Engineering | 2 months | 2026-09-28 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8224715) |
 | Flexport | Rotational Development Program | Forward Deployed Engineering | 2 months | 2026-09-28 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8172300) |
+| Flexport | Rotational Development Program | Forward Deployed Engineering | 2 months | 2026-09-28 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8224715) |
 | Samsara | Sales Engineer, SE Desk (French Bilingual) | Sales Engineering | 2 months | 2026-09-28 | [Apply](https://www.samsara.com/company/careers/roles/7624120?gh_jid=7624120) |
 | Samsara | Sales Engineer, SE Desk - Mid West | Sales Engineering | 2 months | 2026-09-28 | [Apply](https://www.samsara.com/company/careers/roles/7311761?gh_jid=7311761) |
 | Samsara | Sales Engineer, SE Desk - Northeast | Sales Engineering | 2 months | 2026-09-28 | [Apply](https://www.samsara.com/company/careers/roles/7311741?gh_jid=7311741) |
@@ -90,8 +90,8 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 | Snowflake | AI Deployment Strategist | AI Deployment / Applied AI | 2 weeks | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/snowflake/1ffb26ad-9459-4eef-bf85-944abe55ee77) |
 | CircleCI | Support Engineer | Technical Support Engineering | 13 days | 2026-12-08 | [Apply](http://www.circleci.com/careers/jobs/8950379002/?gh_jid=8950379002) |
 | Coinbase | Data Analytics Engineer | Data Analytics | 12 days | 2026-12-09 | [Apply](https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396) |
-| Brex | GRC Engineer II | Solutions Engineering | 11 days | 2026-12-10 | [Apply](https://www.brex.com/careers/8980161002?gh_jid=8980161002) |
 | Brex | GRC Engineer II | Solutions Engineering | 11 days | 2026-12-10 | [Apply](https://www.brex.com/careers/8978901002?gh_jid=8978901002) |
+| Brex | GRC Engineer II | Solutions Engineering | 11 days | 2026-12-10 | [Apply](https://www.brex.com/careers/8980161002?gh_jid=8980161002) |
 | Brex | GRC Engineer II | Solutions Engineering | 11 days | 2026-12-10 | [Apply](https://www.brex.com/careers/8980162002?gh_jid=8980162002) |
 | Dataiku | Sales Engineer (East) | Sales Engineering | 10 days | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/6275323004) |
 | Snowflake | Account Engineer | Implementation Engineering | 9 days | 2026-12-12 | [Apply](https://jobs.ashbyhq.com/snowflake/7d81a1dc-eab3-4d97-89b8-a031c5a7e7e2) |
@@ -144,9 +144,9 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 |---|---|---|---|---|---|---|
 | Coinbase | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY | Not stated | Review | 2 months | [Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
 | Hex | Product Expert | New York; Remote - US; San Francisco | 2+ yrs | Review | 2 months | [Apply](https://jobs.ashbyhq.com/hex/b2c81c35-8f47-46f0-b0c7-cab734109c19) |
-| Flexport | Rotational Development Program | Los Angeles, California, United States; New York City, New York, United States | Not stated | Review | 2 months | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8224715) |
-| Flexport | Rotational Development Program | Atlanta, Georgia, United States; Dallas, Texas, United States | Not stated | Review | 6 weeks | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8353044) |
 | Flexport | Rotational Development Program | Chicago, Illinois, United States; Los Angeles, California, United States | Not stated | Review | 2 months | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8172300) |
+| Flexport | Rotational Development Program | Atlanta, Georgia, United States; Dallas, Texas, United States | Not stated | Review | 6 weeks | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8353044) |
+| Flexport | Rotational Development Program | Los Angeles, California, United States; New York City, New York, United States | Not stated | Review | 2 months | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8224715) |
 
 ## Implementation Engineering
 
@@ -187,8 +187,8 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 |---|---|---|---|---|---|---|
 | WorkOS | Sales Development Engineer | San Francisco; New York City; Remote | 1-2 yrs | Yes | 9 days | [Apply](https://jobs.ashbyhq.com/workos/0b8ebc20-37a2-484a-9220-ce1679764b08) |
 | Block | Software Engineer, Finance Applications | Bay Area, CA, United States of America | Not stated | Review | 2 months | [Apply](http://block.xyz/careers/jobs/4901418008?gh_jid=4901418008) |
-| Brex | GRC Engineer II | Seattle, Washington, United States | 2+ yrs | Review | 11 days | [Apply](https://www.brex.com/careers/8980161002?gh_jid=8980161002) |
 | Brex | GRC Engineer II | New York, New York, United States | 2+ yrs | Review | 11 days | [Apply](https://www.brex.com/careers/8978901002?gh_jid=8978901002) |
+| Brex | GRC Engineer II | Seattle, Washington, United States | 2+ yrs | Review | 11 days | [Apply](https://www.brex.com/careers/8980161002?gh_jid=8980161002) |
 | Brex | GRC Engineer II | San Francisco, California, United States | 2+ yrs | Review | 11 days | [Apply](https://www.brex.com/careers/8980162002?gh_jid=8980162002) |
 | Chainguard | Partner Sales Engineer - West | United States - Remote | 5+ yrs (preferred) | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/chainguard/jobs/4728389006) |
 | GitLab | Solutions Architect - Federal | Remote, United States | Not stated | Review | 4 weeks | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8940485002) |
