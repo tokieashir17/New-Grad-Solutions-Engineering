@@ -631,29 +631,6 @@
     "last_seen": "2026-12-22"
   },
   {
-    "id": "37d82265eecc9fa5",
-    "company": "Chainguard",
-    "title": "Commercial Sales Engineer- West",
-    "category": "Sales Engineering",
-    "location": "United States - Remote",
-    "remote": true,
-    "early_career": false,
-    "experience": {
-      "min_years": 2,
-      "max_years": null,
-      "is_plus": true,
-      "is_required": false
-    },
-    "score": 12,
-    "signals": [
-      "Sales Engineering"
-    ],
-    "url": "https://job-boards.greenhouse.io/chainguard/jobs/4730575006",
-    "source": "greenhouse",
-    "first_seen": "2026-11-20",
-    "last_seen": "2026-12-22"
-  },
-  {
     "id": "4357fec66a813ce0",
     "company": "Databricks",
     "title": "Solutions Architect - Adtech",
@@ -817,6 +794,29 @@
     "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/8234657003",
     "source": "greenhouse",
     "first_seen": "2026-12-15",
+    "last_seen": "2026-12-22"
+  },
+  {
+    "id": "4483f25de5c81a6c",
+    "company": "MongoDB",
+    "title": "2027 - Sales Intern, US",
+    "category": "Sales Engineering",
+    "location": "Austin; New York City",
+    "remote": false,
+    "early_career": false,
+    "experience": {
+      "min_years": null,
+      "max_years": null,
+      "is_plus": false,
+      "is_required": false
+    },
+    "score": 10,
+    "signals": [
+      "Sales Engineering"
+    ],
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8446166",
+    "source": "greenhouse",
+    "first_seen": "2026-12-22",
     "last_seen": "2026-12-22"
   },
   {
@@ -1015,6 +1015,30 @@
     "last_seen": "2026-12-22"
   },
   {
+    "id": "651106378ec5bb19",
+    "company": "UiPath",
+    "title": "Agentic Platform Architect - Healthcare",
+    "category": "Sales Engineering",
+    "location": "Remote-Texas; Remote-Florida; Remote-North Carolina; Remote-Arizona; Remote-Georgia",
+    "remote": true,
+    "early_career": false,
+    "experience": {
+      "min_years": null,
+      "max_years": null,
+      "is_plus": false,
+      "is_required": false
+    },
+    "score": 12,
+    "signals": [
+      "Sales Engineering",
+      "Implementation Engineering"
+    ],
+    "url": "https://jobs.ashbyhq.com/uipath/77e4db91-6d9e-49f9-b6a3-ab158b7aa4f2",
+    "source": "ashby",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22"
+  },
+  {
     "id": "9931f07ffd5ddf7e",
     "company": "Block",
     "title": "Software Engineer, Finance Applications",
@@ -1035,29 +1059,6 @@
     "url": "http://block.xyz/careers/jobs/4901418008?gh_jid=4901418008",
     "source": "greenhouse",
     "first_seen": "2026-09-28",
-    "last_seen": "2026-12-22"
-  },
-  {
-    "id": "e3d411c110ab8257",
-    "company": "Brex",
-    "title": "GRC Engineer II",
-    "category": "Solutions Engineering",
-    "location": "New York, New York, United States",
-    "remote": true,
-    "early_career": false,
-    "experience": {
-      "min_years": 2,
-      "max_years": null,
-      "is_plus": true,
-      "is_required": true
-    },
-    "score": 12,
-    "signals": [
-      "Solutions Engineering"
-    ],
-    "url": "https://www.brex.com/careers/8978901002?gh_jid=8978901002",
-    "source": "greenhouse",
-    "first_seen": "2026-12-10",
     "last_seen": "2026-12-22"
   },
   {
@@ -1102,6 +1103,29 @@
       "Solutions Engineering"
     ],
     "url": "https://www.brex.com/careers/8980162002?gh_jid=8980162002",
+    "source": "greenhouse",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-22"
+  },
+  {
+    "id": "e3d411c110ab8257",
+    "company": "Brex",
+    "title": "GRC Engineer II",
+    "category": "Solutions Engineering",
+    "location": "New York, New York, United States",
+    "remote": true,
+    "early_career": false,
+    "experience": {
+      "min_years": 2,
+      "max_years": null,
+      "is_plus": true,
+      "is_required": true
+    },
+    "score": 12,
+    "signals": [
+      "Solutions Engineering"
+    ],
+    "url": "https://www.brex.com/careers/8978901002?gh_jid=8978901002",
     "source": "greenhouse",
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-22"
