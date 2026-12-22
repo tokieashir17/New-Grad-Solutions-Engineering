@@ -3,7 +3,7 @@
 > Automatically updated job listings for early-career Solutions Engineering, Sales Engineering, Forward Deployed Engineering, Associate Solutions Architect, Applied AI, Customer Success Engineering, Developer Advocacy, Technical Support, Partner Engineering, Data Analytics, and related roles.
 
 **Last updated:** 2026-12-22  
-**Matching jobs:** 65
+**Matching jobs:** 66
 
 ## Categories
 
@@ -12,7 +12,7 @@
 - [Developer Advocacy](#developer-advocacy) (2)
 - [Forward Deployed Engineering](#forward-deployed-engineering) (5)
 - [Implementation Engineering](#implementation-engineering) (5)
-- [Sales Engineering](#sales-engineering) (18)
+- [Sales Engineering](#sales-engineering) (19)
 - [Solutions Engineering](#solutions-engineering) (14)
 - [Technical Consulting](#technical-consulting) (2)
 - [Technical Support Engineering](#technical-support-engineering) (7)
@@ -28,6 +28,7 @@
 | Carta | Tax Associate | San Francisco, CA; Sandy, UT; New York, NY; Seattle, WA | Implementation Engineering | Not stated | 7 days | [Apply](https://job-boards.greenhouse.io/carta/jobs/8203820003) |
 | GitLab | Solutions Architect - PubSec | Remote, United States | Solutions Engineering | Not stated | 5 days | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8988862002) |
 | Twilio | Technical Support Engineer 3 | Remote - US | Technical Support Engineering | 3+ yrs (preferred) | 4 days | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8484656) |
+| UiPath | Agentic Platform Architect | Remote-Texas; Remote-Florida; Remote-North Carolina; Remote-Georgia | Sales Engineering | Not stated | Today | [Apply](https://jobs.ashbyhq.com/uipath/a46e6524-01e7-4ca9-8080-03b69b8ec8f7) |
 | Robinhood | Data Scientist Product, Corporate Strategy | Menlo Park, CA | Data Analytics | Not stated | 5 days | [Apply](https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149) |
 | Datadog | Commercial Sales Engineer | Boston, Massachusetts, USA | Sales Engineering | Not stated | 6 days | [Apply](https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393) |
 | Robinhood | Support Engineer | Denver, CO | Technical Support Engineering | 2+ yrs | 3 days | [Apply](https://boards.greenhouse.io/robinhood/jobs/8498950?t=gh_src=&gh_jid=8498950) |
@@ -104,6 +105,7 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 | Tanium | AI Data Scientist Intern - Summer 2027 | Data Analytics | 4 days | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8176472) |
 | Twilio | Technical Support Engineer 3 | Technical Support Engineering | 4 days | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8484656) |
 | Robinhood | Support Engineer | Technical Support Engineering | 3 days | 2026-12-19 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8498950?t=gh_src=&gh_jid=8498950) |
+| UiPath | Agentic Platform Architect | Sales Engineering | Today | 2026-12-22 | [Apply](https://jobs.ashbyhq.com/uipath/a46e6524-01e7-4ca9-8080-03b69b8ec8f7) |
 
 ## AI Deployment / Applied AI
 
@@ -140,8 +142,8 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 |---|---|---|---|---|---|---|
 | Coinbase | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY | Not stated | Review | 2 months | [Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
 | Hex | Product Expert | New York; Remote - US; San Francisco | 2+ yrs | Review | 2 months | [Apply](https://jobs.ashbyhq.com/hex/b2c81c35-8f47-46f0-b0c7-cab734109c19) |
-| Flexport | Rotational Development Program | Los Angeles, California, United States; New York City, New York, United States | Not stated | Review | 2 months | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8224715) |
 | Flexport | Rotational Development Program | Atlanta, Georgia, United States; Dallas, Texas, United States | Not stated | Review | 6 weeks | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8353044) |
+| Flexport | Rotational Development Program | Los Angeles, California, United States; New York City, New York, United States | Not stated | Review | 2 months | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8224715) |
 | Flexport | Rotational Development Program | Chicago, Illinois, United States; Los Angeles, California, United States | Not stated | Review | 2 months | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8172300) |
 
 ## Implementation Engineering
@@ -171,6 +173,7 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 | Chainguard | Commercial Sales Engineer- East | United States - Remote | 2+ yrs (preferred) | Review | 8 weeks | [Apply](https://job-boards.greenhouse.io/chainguard/jobs/4723766006) |
 | Chainguard | Commercial Sales Engineer- West | United States - Remote | 2+ yrs (preferred) | Review | 4 weeks | [Apply](https://job-boards.greenhouse.io/chainguard/jobs/4730575006) |
 | GitLab | Customer Success Architect | Remote, United States | Not stated | Review | 2 months | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8877426002) |
+| UiPath | Agentic Platform Architect | Remote-Texas; Remote-Florida; Remote-North Carolina; Remote-Georgia | Not stated | Review | Today | [Apply](https://jobs.ashbyhq.com/uipath/a46e6524-01e7-4ca9-8080-03b69b8ec8f7) |
 | Databricks | Solutions Architect - Adtech | United States | Not stated | Review | 2 months | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8893716002) |
 | Benchling | AI GTM Specialist, Model Hub | San Francisco, CA | Not stated | Review | 4 weeks | [Apply](https://jobs.ashbyhq.com/benchling/89a58a83-82ee-4d9f-8d9d-a8056af04531) |
 | Datadog | Commercial Sales Engineer | Boston, Massachusetts, USA | Not stated | Review | 6 days | [Apply](https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393) |
