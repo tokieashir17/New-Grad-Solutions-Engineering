@@ -1,5 +1,31 @@
 [
   {
+    "id": "dc6dd04f3fcb4b46",
+    "company": "Databricks",
+    "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+    "category": "AI Deployment / Applied AI",
+    "location": "New York City, New York; San Francisco, California",
+    "remote": false,
+    "early_career": true,
+    "experience": {
+      "min_years": null,
+      "max_years": null,
+      "is_plus": false,
+      "is_required": false
+    },
+    "score": 19,
+    "signals": [
+      "AI Deployment / Applied AI",
+      "Forward Deployed Engineering",
+      "new grad",
+      "early career"
+    ],
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+    "source": "greenhouse",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "0961fccac7cbb76b",
     "company": "Databricks",
     "title": "Customer Enablement Architect",
@@ -118,53 +144,6 @@
     "url": "https://job-boards.greenhouse.io/braze/jobs/8400152",
     "source": "greenhouse",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-23"
-  },
-  {
-    "id": "d38f4fee211fd92d",
-    "company": "Coinbase",
-    "title": "Data Analytics Engineer",
-    "category": "Data Analytics",
-    "location": "Remote - USA",
-    "remote": true,
-    "early_career": true,
-    "experience": {
-      "min_years": 1,
-      "max_years": null,
-      "is_plus": true,
-      "is_required": true
-    },
-    "score": 16,
-    "signals": [
-      "Data Analytics",
-      "1+ years"
-    ],
-    "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
-    "source": "greenhouse",
-    "first_seen": "2026-12-09",
-    "last_seen": "2026-12-23"
-  },
-  {
-    "id": "916768dd601a16e1",
-    "company": "Coinbase",
-    "title": "People Analytics Intern",
-    "category": "Data Analytics",
-    "location": "Hybrid - New York, NY",
-    "remote": true,
-    "early_career": false,
-    "experience": {
-      "min_years": null,
-      "max_years": null,
-      "is_plus": false,
-      "is_required": false
-    },
-    "score": 12,
-    "signals": [
-      "Data Analytics"
-    ],
-    "url": "https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517",
-    "source": "greenhouse",
-    "first_seen": "2026-11-21",
     "last_seen": "2026-12-23"
   },
   {
@@ -352,11 +331,11 @@
     "last_seen": "2026-12-23"
   },
   {
-    "id": "309a6aeeb62c454a",
+    "id": "b98fd796e3c39bec",
     "company": "Flexport",
     "title": "Rotational Development Program",
     "category": "Forward Deployed Engineering",
-    "location": "Chicago, Illinois, United States; Los Angeles, California, United States",
+    "location": "San Francisco, California, United States",
     "remote": false,
     "early_career": false,
     "experience": {
@@ -369,9 +348,9 @@
     "signals": [
       "Forward Deployed Engineering"
     ],
-    "url": "https://job-boards.greenhouse.io/flexport/jobs/8172300",
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8512086",
     "source": "greenhouse",
-    "first_seen": "2026-09-28",
+    "first_seen": "2026-12-23",
     "last_seen": "2026-12-23"
   },
   {
@@ -402,7 +381,7 @@
     "company": "Flexport",
     "title": "Rotational Development Program",
     "category": "Forward Deployed Engineering",
-    "location": "Los Angeles, California, United States; New York City, New York, United States",
+    "location": "New York City, New York, United States",
     "remote": false,
     "early_career": false,
     "experience": {
@@ -416,6 +395,29 @@
       "Forward Deployed Engineering"
     ],
     "url": "https://job-boards.greenhouse.io/flexport/jobs/8224715",
+    "source": "greenhouse",
+    "first_seen": "2026-09-28",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "309a6aeeb62c454a",
+    "company": "Flexport",
+    "title": "Rotational Development Program",
+    "category": "Forward Deployed Engineering",
+    "location": "Chicago, Illinois, United States; Los Angeles, California, United States",
+    "remote": false,
+    "early_career": false,
+    "experience": {
+      "min_years": null,
+      "max_years": null,
+      "is_plus": false,
+      "is_required": false
+    },
+    "score": 10,
+    "signals": [
+      "Forward Deployed Engineering"
+    ],
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8172300",
     "source": "greenhouse",
     "first_seen": "2026-09-28",
     "last_seen": "2026-12-23"
@@ -1085,29 +1087,6 @@
     "last_seen": "2026-12-23"
   },
   {
-    "id": "9c6e65556938fe52",
-    "company": "Brex",
-    "title": "GRC Engineer II",
-    "category": "Solutions Engineering",
-    "location": "San Francisco, California, United States",
-    "remote": true,
-    "early_career": false,
-    "experience": {
-      "min_years": 2,
-      "max_years": null,
-      "is_plus": true,
-      "is_required": true
-    },
-    "score": 12,
-    "signals": [
-      "Solutions Engineering"
-    ],
-    "url": "https://www.brex.com/careers/8980162002?gh_jid=8980162002",
-    "source": "greenhouse",
-    "first_seen": "2026-12-10",
-    "last_seen": "2026-12-23"
-  },
-  {
     "id": "e3d411c110ab8257",
     "company": "Brex",
     "title": "GRC Engineer II",
@@ -1126,6 +1105,29 @@
       "Solutions Engineering"
     ],
     "url": "https://www.brex.com/careers/8978901002?gh_jid=8978901002",
+    "source": "greenhouse",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "9c6e65556938fe52",
+    "company": "Brex",
+    "title": "GRC Engineer II",
+    "category": "Solutions Engineering",
+    "location": "San Francisco, California, United States",
+    "remote": true,
+    "early_career": false,
+    "experience": {
+      "min_years": 2,
+      "max_years": null,
+      "is_plus": true,
+      "is_required": true
+    },
+    "score": 12,
+    "signals": [
+      "Solutions Engineering"
+    ],
+    "url": "https://www.brex.com/careers/8980162002?gh_jid=8980162002",
     "source": "greenhouse",
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-23"
