@@ -3,7 +3,7 @@
 > Automatically updated job listings for early-career Solutions Engineering, Sales Engineering, Forward Deployed Engineering, Associate Solutions Architect, Applied AI, Customer Success Engineering, Developer Advocacy, Technical Support, Partner Engineering, Data Analytics, and related roles.
 
 **Last updated:** 2026-12-24  
-**Matching jobs:** 67
+**Matching jobs:** 69
 
 ## Categories
 
@@ -14,7 +14,7 @@
 - [Implementation Engineering](#implementation-engineering) (5)
 - [Sales Engineering](#sales-engineering) (20)
 - [Solutions Engineering](#solutions-engineering) (14)
-- [Technical Consulting](#technical-consulting) (2)
+- [Technical Consulting](#technical-consulting) (4)
 - [Technical Support Engineering](#technical-support-engineering) (7)
 
 - [How Long Postings Have Been Up](#how-long-postings-have-been-up)
@@ -25,6 +25,8 @@
 |---|---|---|---|---|---|---|
 | Databricks | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) | New York City, New York; San Francisco, California | AI Deployment / Applied AI | Not stated | 1 day | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) |
 | Snowflake | Associate Account Engineer | US-CA-Menlo Park; Portland, OR; US-GA-Atlanta; US-CO-Denver; Salt Lake City, UT | Implementation Engineering | Not stated | 6 days | [Apply](https://jobs.ashbyhq.com/snowflake/2b0155a2-5491-4451-b2fa-5a4354d87e68) |
+| GitLab | Solutions Architect (SMB) | Remote, United States | Technical Consulting | Not stated | Today | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8997945002) |
+| GitLab | Solutions Architect - Financial Services | Remote, United States | Technical Consulting | Not stated | Today | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8995480002) |
 | GitLab | Solutions Architect - PubSec | Remote, United States | Solutions Engineering | Not stated | 7 days | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8988862002) |
 | Twilio | Technical Support Engineer 3 | Remote - US | Technical Support Engineering | 3+ yrs (preferred) | 6 days | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8484656) |
 | UiPath | Agentic Platform Architect | Remote-Texas; Remote-Florida; Remote-North Carolina; Remote-Georgia | Sales Engineering | Not stated | 2 days | [Apply](https://jobs.ashbyhq.com/uipath/a46e6524-01e7-4ca9-8080-03b69b8ec8f7) |
@@ -87,8 +89,8 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 | Ramp | Technical Consultant, NetSuite \| Commercial | Technical Consulting | 2 weeks | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/ramp/178290e1-ee61-43e1-8781-b82d00f77218) |
 | Snowflake | AI Deployment Strategist | AI Deployment / Applied AI | 2 weeks | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/snowflake/1ffb26ad-9459-4eef-bf85-944abe55ee77) |
 | CircleCI | Support Engineer | Technical Support Engineering | 2 weeks | 2026-12-08 | [Apply](http://www.circleci.com/careers/jobs/8950379002/?gh_jid=8950379002) |
-| Brex | GRC Engineer II | Solutions Engineering | 2 weeks | 2026-12-10 | [Apply](https://www.brex.com/careers/8980161002?gh_jid=8980161002) |
 | Brex | GRC Engineer II | Solutions Engineering | 2 weeks | 2026-12-10 | [Apply](https://www.brex.com/careers/8978901002?gh_jid=8978901002) |
+| Brex | GRC Engineer II | Solutions Engineering | 2 weeks | 2026-12-10 | [Apply](https://www.brex.com/careers/8980161002?gh_jid=8980161002) |
 | Brex | GRC Engineer II | Solutions Engineering | 2 weeks | 2026-12-10 | [Apply](https://www.brex.com/careers/8980162002?gh_jid=8980162002) |
 | Dataiku | Sales Engineer (East) | Sales Engineering | 13 days | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/6275323004) |
 | Snowflake | Account Engineer | Implementation Engineering | 12 days | 2026-12-12 | [Apply](https://jobs.ashbyhq.com/snowflake/7d81a1dc-eab3-4d97-89b8-a031c5a7e7e2) |
@@ -108,6 +110,8 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 | UiPath | Agentic Platform Architect - Healthcare | Sales Engineering | 2 days | 2026-12-22 | [Apply](https://jobs.ashbyhq.com/uipath/77e4db91-6d9e-49f9-b6a3-ab158b7aa4f2) |
 | Databricks | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) | AI Deployment / Applied AI | 1 day | 2026-12-23 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) |
 | Flexport | Rotational Development Program | Forward Deployed Engineering | 1 day | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8512086) |
+| GitLab | Solutions Architect (SMB) | Technical Consulting | Today | 2026-12-24 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8997945002) |
+| GitLab | Solutions Architect - Financial Services | Technical Consulting | Today | 2026-12-24 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8995480002) |
 
 ## AI Deployment / Applied AI
 
@@ -143,10 +147,10 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 |---|---|---|---|---|---|---|
 | Coinbase | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY | Not stated | Review | 2 months | [Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
 | Hex | Product Expert | New York; Remote - US; San Francisco | 2+ yrs | Review | 2 months | [Apply](https://jobs.ashbyhq.com/hex/b2c81c35-8f47-46f0-b0c7-cab734109c19) |
-| Flexport | Rotational Development Program | Atlanta, Georgia, United States; Dallas, Texas, United States | Not stated | Review | 7 weeks | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8353044) |
 | Flexport | Rotational Development Program | Chicago, Illinois, United States; Los Angeles, California, United States | Not stated | Review | 2 months | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8172300) |
-| Flexport | Rotational Development Program | New York City, New York, United States | Not stated | Review | 2 months | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8224715) |
 | Flexport | Rotational Development Program | San Francisco, California, United States | Not stated | Review | 1 day | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8512086) |
+| Flexport | Rotational Development Program | New York City, New York, United States | Not stated | Review | 2 months | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8224715) |
+| Flexport | Rotational Development Program | Atlanta, Georgia, United States; Dallas, Texas, United States | Not stated | Review | 7 weeks | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8353044) |
 
 ## Implementation Engineering
 
@@ -189,8 +193,8 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 |---|---|---|---|---|---|---|
 | WorkOS | Sales Development Engineer | San Francisco; New York City; Remote | 1-2 yrs | Yes | 12 days | [Apply](https://jobs.ashbyhq.com/workos/0b8ebc20-37a2-484a-9220-ce1679764b08) |
 | Block | Software Engineer, Finance Applications | Bay Area, CA, United States of America | Not stated | Review | 2 months | [Apply](http://block.xyz/careers/jobs/4901418008?gh_jid=4901418008) |
-| Brex | GRC Engineer II | Seattle, Washington, United States | 2+ yrs | Review | 2 weeks | [Apply](https://www.brex.com/careers/8980161002?gh_jid=8980161002) |
 | Brex | GRC Engineer II | New York, New York, United States | 2+ yrs | Review | 2 weeks | [Apply](https://www.brex.com/careers/8978901002?gh_jid=8978901002) |
+| Brex | GRC Engineer II | Seattle, Washington, United States | 2+ yrs | Review | 2 weeks | [Apply](https://www.brex.com/careers/8980161002?gh_jid=8980161002) |
 | Brex | GRC Engineer II | San Francisco, California, United States | 2+ yrs | Review | 2 weeks | [Apply](https://www.brex.com/careers/8980162002?gh_jid=8980162002) |
 | Chainguard | Partner Sales Engineer - West | United States - Remote | 5+ yrs (preferred) | Review | 6 weeks | [Apply](https://job-boards.greenhouse.io/chainguard/jobs/4728389006) |
 | GitLab | Solutions Architect - Federal | Remote, United States | Not stated | Review | 5 weeks | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8940485002) |
@@ -208,6 +212,8 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 |---|---|---|---|---|---|---|
 | Elastic | Partner Solutions Architect | Austin, TX | 0-2 yrs | Yes | 6 weeks | [Apply](https://jobs.elastic.co/jobs?gh_jid=8348532&gh_jid=8348532) |
 | Ramp | Technical Consultant, NetSuite \| Commercial | Remote (US) | Not stated | Review | 2 weeks | [Apply](https://jobs.ashbyhq.com/ramp/178290e1-ee61-43e1-8781-b82d00f77218) |
+| GitLab | Solutions Architect (SMB) | Remote, United States | Not stated | Review | Today | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8997945002) |
+| GitLab | Solutions Architect - Financial Services | Remote, United States | Not stated | Review | Today | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8995480002) |
 
 ## Technical Support Engineering
 

@@ -331,29 +331,6 @@
     "last_seen": "2026-12-24"
   },
   {
-    "id": "7e0b9c6c9e8cd208",
-    "company": "Flexport",
-    "title": "Rotational Development Program",
-    "category": "Forward Deployed Engineering",
-    "location": "Atlanta, Georgia, United States; Dallas, Texas, United States",
-    "remote": false,
-    "early_career": false,
-    "experience": {
-      "min_years": null,
-      "max_years": null,
-      "is_plus": false,
-      "is_required": false
-    },
-    "score": 10,
-    "signals": [
-      "Forward Deployed Engineering"
-    ],
-    "url": "https://job-boards.greenhouse.io/flexport/jobs/8353044",
-    "source": "greenhouse",
-    "first_seen": "2026-11-04",
-    "last_seen": "2026-12-24"
-  },
-  {
     "id": "309a6aeeb62c454a",
     "company": "Flexport",
     "title": "Rotational Development Program",
@@ -374,6 +351,29 @@
     "url": "https://job-boards.greenhouse.io/flexport/jobs/8172300",
     "source": "greenhouse",
     "first_seen": "2026-09-28",
+    "last_seen": "2026-12-24"
+  },
+  {
+    "id": "b98fd796e3c39bec",
+    "company": "Flexport",
+    "title": "Rotational Development Program",
+    "category": "Forward Deployed Engineering",
+    "location": "San Francisco, California, United States",
+    "remote": false,
+    "early_career": false,
+    "experience": {
+      "min_years": null,
+      "max_years": null,
+      "is_plus": false,
+      "is_required": false
+    },
+    "score": 10,
+    "signals": [
+      "Forward Deployed Engineering"
+    ],
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8512086",
+    "source": "greenhouse",
+    "first_seen": "2026-12-23",
     "last_seen": "2026-12-24"
   },
   {
@@ -400,11 +400,11 @@
     "last_seen": "2026-12-24"
   },
   {
-    "id": "b98fd796e3c39bec",
+    "id": "7e0b9c6c9e8cd208",
     "company": "Flexport",
     "title": "Rotational Development Program",
     "category": "Forward Deployed Engineering",
-    "location": "San Francisco, California, United States",
+    "location": "Atlanta, Georgia, United States; Dallas, Texas, United States",
     "remote": false,
     "early_career": false,
     "experience": {
@@ -417,9 +417,9 @@
     "signals": [
       "Forward Deployed Engineering"
     ],
-    "url": "https://job-boards.greenhouse.io/flexport/jobs/8512086",
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8353044",
     "source": "greenhouse",
-    "first_seen": "2026-12-23",
+    "first_seen": "2026-11-04",
     "last_seen": "2026-12-24"
   },
   {
@@ -1064,29 +1064,6 @@
     "last_seen": "2026-12-24"
   },
   {
-    "id": "6241884308560985",
-    "company": "Brex",
-    "title": "GRC Engineer II",
-    "category": "Solutions Engineering",
-    "location": "Seattle, Washington, United States",
-    "remote": true,
-    "early_career": false,
-    "experience": {
-      "min_years": 2,
-      "max_years": null,
-      "is_plus": true,
-      "is_required": true
-    },
-    "score": 12,
-    "signals": [
-      "Solutions Engineering"
-    ],
-    "url": "https://www.brex.com/careers/8980161002?gh_jid=8980161002",
-    "source": "greenhouse",
-    "first_seen": "2026-12-10",
-    "last_seen": "2026-12-24"
-  },
-  {
     "id": "e3d411c110ab8257",
     "company": "Brex",
     "title": "GRC Engineer II",
@@ -1105,6 +1082,29 @@
       "Solutions Engineering"
     ],
     "url": "https://www.brex.com/careers/8978901002?gh_jid=8978901002",
+    "source": "greenhouse",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-24"
+  },
+  {
+    "id": "6241884308560985",
+    "company": "Brex",
+    "title": "GRC Engineer II",
+    "category": "Solutions Engineering",
+    "location": "Seattle, Washington, United States",
+    "remote": true,
+    "early_career": false,
+    "experience": {
+      "min_years": 2,
+      "max_years": null,
+      "is_plus": true,
+      "is_required": true
+    },
+    "score": 12,
+    "signals": [
+      "Solutions Engineering"
+    ],
+    "url": "https://www.brex.com/careers/8980161002?gh_jid=8980161002",
     "source": "greenhouse",
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-24"
@@ -1396,6 +1396,52 @@
     "url": "https://jobs.elastic.co/jobs?gh_jid=8348532&gh_jid=8348532",
     "source": "greenhouse",
     "first_seen": "2026-11-10",
+    "last_seen": "2026-12-24"
+  },
+  {
+    "id": "09f737159a9a5b6f",
+    "company": "GitLab",
+    "title": "Solutions Architect (SMB)",
+    "category": "Technical Consulting",
+    "location": "Remote, United States",
+    "remote": true,
+    "early_career": false,
+    "experience": {
+      "min_years": null,
+      "max_years": null,
+      "is_plus": false,
+      "is_required": false
+    },
+    "score": 12,
+    "signals": [
+      "Technical Consulting"
+    ],
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8997945002",
+    "source": "greenhouse",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24"
+  },
+  {
+    "id": "dcfed46654530a89",
+    "company": "GitLab",
+    "title": "Solutions Architect - Financial Services",
+    "category": "Technical Consulting",
+    "location": "Remote, United States",
+    "remote": true,
+    "early_career": false,
+    "experience": {
+      "min_years": null,
+      "max_years": null,
+      "is_plus": false,
+      "is_required": false
+    },
+    "score": 12,
+    "signals": [
+      "Technical Consulting"
+    ],
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995480002",
+    "source": "greenhouse",
+    "first_seen": "2026-12-24",
     "last_seen": "2026-12-24"
   },
   {
