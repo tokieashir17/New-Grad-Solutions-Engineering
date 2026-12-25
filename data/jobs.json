@@ -354,11 +354,11 @@
     "last_seen": "2026-12-25"
   },
   {
-    "id": "b98fd796e3c39bec",
+    "id": "7e0b9c6c9e8cd208",
     "company": "Flexport",
     "title": "Rotational Development Program",
     "category": "Forward Deployed Engineering",
-    "location": "San Francisco, California, United States",
+    "location": "Atlanta, Georgia, United States; Dallas, Texas, United States",
     "remote": false,
     "early_career": false,
     "experience": {
@@ -371,9 +371,9 @@
     "signals": [
       "Forward Deployed Engineering"
     ],
-    "url": "https://job-boards.greenhouse.io/flexport/jobs/8512086",
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8353044",
     "source": "greenhouse",
-    "first_seen": "2026-12-23",
+    "first_seen": "2026-11-04",
     "last_seen": "2026-12-25"
   },
   {
@@ -400,11 +400,11 @@
     "last_seen": "2026-12-25"
   },
   {
-    "id": "7e0b9c6c9e8cd208",
+    "id": "b98fd796e3c39bec",
     "company": "Flexport",
     "title": "Rotational Development Program",
     "category": "Forward Deployed Engineering",
-    "location": "Atlanta, Georgia, United States; Dallas, Texas, United States",
+    "location": "San Francisco, California, United States",
     "remote": false,
     "early_career": false,
     "experience": {
@@ -417,9 +417,9 @@
     "signals": [
       "Forward Deployed Engineering"
     ],
-    "url": "https://job-boards.greenhouse.io/flexport/jobs/8353044",
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8512086",
     "source": "greenhouse",
-    "first_seen": "2026-11-04",
+    "first_seen": "2026-12-23",
     "last_seen": "2026-12-25"
   },
   {
@@ -1064,11 +1064,11 @@
     "last_seen": "2026-12-25"
   },
   {
-    "id": "e3d411c110ab8257",
+    "id": "9c6e65556938fe52",
     "company": "Brex",
     "title": "GRC Engineer II",
     "category": "Solutions Engineering",
-    "location": "New York, New York, United States",
+    "location": "San Francisco, California, United States",
     "remote": true,
     "early_career": false,
     "experience": {
@@ -1081,7 +1081,7 @@
     "signals": [
       "Solutions Engineering"
     ],
-    "url": "https://www.brex.com/careers/8978901002?gh_jid=8978901002",
+    "url": "https://www.brex.com/careers/8980162002?gh_jid=8980162002",
     "source": "greenhouse",
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-25"
@@ -1110,11 +1110,11 @@
     "last_seen": "2026-12-25"
   },
   {
-    "id": "9c6e65556938fe52",
+    "id": "e3d411c110ab8257",
     "company": "Brex",
     "title": "GRC Engineer II",
     "category": "Solutions Engineering",
-    "location": "San Francisco, California, United States",
+    "location": "New York, New York, United States",
     "remote": true,
     "early_career": false,
     "experience": {
@@ -1127,7 +1127,7 @@
     "signals": [
       "Solutions Engineering"
     ],
-    "url": "https://www.brex.com/careers/8980162002?gh_jid=8980162002",
+    "url": "https://www.brex.com/careers/8978901002?gh_jid=8978901002",
     "source": "greenhouse",
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-25"
