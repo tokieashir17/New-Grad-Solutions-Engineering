@@ -3,7 +3,7 @@
 > Automatically updated job listings for early-career Solutions Engineering, Sales Engineering, Forward Deployed Engineering, Associate Solutions Architect, Applied AI, Customer Success Engineering, Developer Advocacy, Technical Support, Partner Engineering, Data Analytics, and related roles.
 
 **Last updated:** 2026-12-31  
-**Matching jobs:** 68
+**Matching jobs:** 67
 
 ## Categories
 
@@ -13,7 +13,7 @@
 - [Forward Deployed Engineering](#forward-deployed-engineering) (6)
 - [Implementation Engineering](#implementation-engineering) (5)
 - [Sales Engineering](#sales-engineering) (20)
-- [Solutions Engineering](#solutions-engineering) (14)
+- [Solutions Engineering](#solutions-engineering) (13)
 - [Technical Consulting](#technical-consulting) (4)
 - [Technical Support Engineering](#technical-support-engineering) (7)
 
@@ -46,7 +46,6 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 | Snowflake | Sales Development Representative - Spanish Speaker | Sales Engineering | 2 months | 2026-10-03 | [Apply](https://jobs.ashbyhq.com/snowflake/d1823395-6522-4b35-bfbf-365ad939529f) |
 | Scale AI | Enterprise AI Development Strategist | AI Deployment / Applied AI | 2 months | 2026-10-07 | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4741087005) |
 | Coinbase | Forward Deployed Engineer Intern (HR Technology) | Forward Deployed Engineering | 2 months | 2026-10-09 | [Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
-| Databricks | Solutions Engineer | Solutions Engineering | 2 months | 2026-10-15 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8886944002) |
 | GitLab | Customer Success Architect | Sales Engineering | 2 months | 2026-10-17 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8877426002) |
 | Databricks | Solutions Architect - Adtech | Sales Engineering | 2 months | 2026-10-19 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8893716002) |
 | Chainguard | Commercial Sales Engineer- East | Sales Engineering | 2 months | 2026-10-26 | [Apply](https://job-boards.greenhouse.io/chainguard/jobs/4723766006) |
@@ -187,7 +186,6 @@ Age is measured from when this tracker first saw the posting (`first_seen`), whi
 | GitLab | Solutions Architect - Federal | Remote, United States | Not stated | Review | 6 weeks | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8940485002) |
 | GitLab | Solutions Architect - PubSec | Remote, United States | Not stated | Review | 2 weeks | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8988862002) |
 | GitLab | Solutions Architect - SLED (East) | Remote, United States | Not stated | Review | 6 weeks | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8941364002) |
-| Databricks | Solutions Engineer | Chicago, Illinois | 2+ yrs | Review | 2 months | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8886944002) |
 | Snowflake | Cloud Support Engineer (Night Shift) | IN-Pune | 2+ yrs (preferred) | Review | 5 weeks | [Apply](https://jobs.ashbyhq.com/snowflake/86da04ed-74b3-4cde-aa86-98cb580f63a6) |
 | Planhat | Technical Deployment Specialist | Los Angeles; New York | Not stated | Review | 3 months | [Apply](https://jobs.ashbyhq.com/planhat/7ca188de-4f4b-43aa-969d-4a59a2243067) |
 | Snowflake | Commercial Solutions Engineer - Acquisition | DE-Berlin-Trion Building | Not stated | Review | 6 weeks | [Apply](https://jobs.ashbyhq.com/snowflake/f86b9707-4718-43ed-99b8-29913a9118fd) |
